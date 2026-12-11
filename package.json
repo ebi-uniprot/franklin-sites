@@ -27,8 +27,6 @@
     "build": "rm -r dist; pnpm build-library && pnpm build-types && pnpm build-storybook",
     "build-library": "vite build --config vite.config.ts",
     "build-types": "tsc --project tsconfig.declaration.json",
-    "jest-coverage-ratchet": "jest-coverage-ratchet",
-    "coverage-bump": "npm-run-all test:unit jest-coverage-ratchet",
     "test": "npm-run-all --continue-on-error test:*",
     "test:lint": "eslint --cache --cache-location 'node_modules/.eslintcache'",
     "test:types": "tsc --project tsconfig.check.json",
