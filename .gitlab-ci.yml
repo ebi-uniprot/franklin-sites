@@ -25,6 +25,7 @@ deploy:
     - rm -r franklin-sites/*
     - cp -r build/* franklin-sites
     - cd franklin-sites
+    - touch .nojekyll # Without it GitHub Pages drops Storybook's _manager-chunks folder
     - git add -A
     - test -z "$(git status --porcelain)" && exit 0 # Don't commit and push if no changes
     - git commit -m "Deploy gitlab.ebi.ac.uk/uniprot/uniprot-website/franklin-sites to github.com/ebi-uniprot/franklin-sites.git:gh-pages"
