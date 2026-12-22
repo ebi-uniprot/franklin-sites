@@ -1,0 +1,5 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{n as t}from"./iframe-CbL5wEAp.js";import{n,o as r}from"./utils-D_8nS2ub.js";var i,a;function o(){return(o=e((()=>{r(),i=t(),a=({children:e})=>(0,i.jsx)(i.Fragment,{children:n(e)})})))()}var s,c,l,u,d,f,p,m,h;function g(){return(g=e((()=>{o(),s=t(),f={title:`Visualisation/Long number`},p=()=>(0,s.jsx)(a,{children:1e9}),m=()=>(0,s.jsx)(a,{children:100}),h=[`LongNumber`,`ShortNumber`],p.parameters={...p.parameters,docs:{...(c=p.parameters)==null?void 0:c.docs,source:{originalSource:`() => (
+  <LongNumberComponent>{1000000000}</LongNumberComponent>
+)`,...(l=p.parameters)==null||(l=l.docs)==null?void 0:l.source}}},m.parameters={...m.parameters,docs:{...(u=m.parameters)==null?void 0:u.docs,source:{originalSource:`() => (
+  <LongNumberComponent>{100}</LongNumberComponent>
+)`,...(d=m.parameters)==null||(d=d.docs)==null?void 0:d.source}}}})))()}g();export{p as LongNumber,m as ShortNumber,h as __namedExportsOrder,f as default};
