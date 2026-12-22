@@ -1,0 +1,154 @@
+{
+  "components": {
+    "core-external-link": {
+      "id": "core-external-link",
+      "name": "EL",
+      "path": "./stories/ExternalLink.stories.tsx",
+      "import": "import { ExternalLink as EL } from 'franklin-sites';",
+      "stories": {
+        "core-external-link--external-link": {
+          "id": "core-external-link--external-link",
+          "name": "External Link",
+          "snippet": "const ExternalLink = () => (\n  <EL url=\"https://www.ebi.ac.uk/\" noIcon={false} tidyUrl={false}>\n    external link\n  </EL>\n);",
+          "template": [
+            "const ExternalLink = () => (\n  <EL",
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": " url=\"https://www.ebi.ac.uk/\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "noIcon",
+              "text": " noIcon={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tidyUrl",
+              "text": " tidyUrl={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "url",
+                "noIcon",
+                "tidyUrl",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    external link",
+              "space": "\n    "
+            },
+            "\n  </EL>\n);"
+          ]
+        },
+        "core-external-link--external-link-without-passing-text": {
+          "id": "core-external-link--external-link-without-passing-text",
+          "name": "External Link Without Passing Text",
+          "snippet": "const ExternalLinkWithoutPassingText = () => (\n  <EL url=\"https://www.ebi.ac.uk/\" noIcon={false} tidyUrl={false}>\n    {undefined}\n  </EL>\n);",
+          "template": [
+            "const ExternalLinkWithoutPassingText = () => (\n  <EL",
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": " url=\"https://www.ebi.ac.uk/\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "noIcon",
+              "text": " noIcon={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tidyUrl",
+              "text": " tidyUrl={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "url",
+                "noIcon",
+                "tidyUrl",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {undefined}",
+              "space": "\n    "
+            },
+            "\n  </EL>\n);"
+          ]
+        },
+        "core-external-link--external-link-with-null-url": {
+          "id": "core-external-link--external-link-with-null-url",
+          "name": "External Link With Null Url",
+          "snippet": "const ExternalLinkWithNullUrl = () => (\n  <EL url={null} noIcon={false} tidyUrl={false}>\n    external link\n  </EL>\n);",
+          "template": [
+            "const ExternalLinkWithNullUrl = () => (\n  <EL",
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": " url={null}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "noIcon",
+              "text": " noIcon={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tidyUrl",
+              "text": " tidyUrl={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "url",
+                "noIcon",
+                "tidyUrl",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    external link",
+              "space": "\n    "
+            },
+            "\n  </EL>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

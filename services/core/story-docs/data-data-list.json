@@ -1,0 +1,37 @@
+{
+  "components": {
+    "data-data-list": {
+      "id": "data-data-list",
+      "name": "DataListComponent",
+      "path": "./stories/DataList.stories.tsx",
+      "import": "import {\n  Card,\n  DataDecorator,\n  DataList as DataListComponent,\n  DataListWithLoader as DataListWithLoaderComponent,\n  DataLoaderDecorator,\n} from 'franklin-sites';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "data-data-list--data-list": {
+          "id": "data-data-list--data-list",
+          "name": "Data List",
+          "snippet": "const DataList = (args) => {\n  const { isSelectable, onSelectionChange, clickToLoad, ...restArgs } = args;\n  const finalOnSelectionChange = isSelectable ? onSelectionChange : undefined;\n  const dataRenderer = createDataRenderer(!!finalOnSelectionChange);\n  return (\n    <DataDecorator>\n      {(props: CommonProps) => (\n        <DataListComponent\n          {...props}\n          {...restArgs}\n          onSelectionChange={finalOnSelectionChange}\n          dataRenderer={dataRenderer}\n        />\n      )}\n    </DataDecorator>\n  );\n};",
+          "template": [
+            "const DataList = (args) => {\n  const { isSelectable, onSelectionChange, clickToLoad, ...restArgs } = args;\n  const finalOnSelectionChange = isSelectable ? onSelectionChange : undefined;\n  const dataRenderer = createDataRenderer(!!finalOnSelectionChange);\n  return (\n    <DataDecorator>\n      {(props: CommonProps) => (\n        <DataListComponent\n          {...props}\n          {...restArgs}\n          onSelectionChange={finalOnSelectionChange}\n          dataRenderer={dataRenderer}\n        />\n      )}\n    </DataDecorator>\n  );\n};"
+          ]
+        },
+        "data-data-list--data-list-with-loader": {
+          "id": "data-data-list--data-list-with-loader",
+          "name": "Data List With Loader",
+          "snippet": "const DataListWithLoader = (args) => {\n  const { isSelectable, onSelectionChange, ...restArgs } = args;\n  const finalOnSelectionChange = isSelectable ? onSelectionChange : undefined;\n  const dataRenderer = createDataRenderer(!!finalOnSelectionChange);\n  return (\n    <DataLoaderDecorator>\n      {(props: CommonProps & WrapperProps<DataType>) => (\n        <DataListWithLoaderWrapper\n          props={{\n            ...props,\n            ...restArgs,\n            onSelectionChange: finalOnSelectionChange,\n          }}\n          dataRenderer={dataRenderer}\n        />\n      )}\n    </DataLoaderDecorator>\n  );\n};",
+          "template": [
+            "const DataListWithLoader = (args) => {\n  const { isSelectable, onSelectionChange, ...restArgs } = args;\n  const finalOnSelectionChange = isSelectable ? onSelectionChange : undefined;\n  const dataRenderer = createDataRenderer(!!finalOnSelectionChange);\n  return (\n    <DataLoaderDecorator>\n      {(props: CommonProps & WrapperProps<DataType>) => (\n        <DataListWithLoaderWrapper\n          props={{\n            ...props,\n            ...restArgs,\n            onSelectionChange: finalOnSelectionChange,\n          }}\n          dataRenderer={dataRenderer}\n        />\n      )}\n    </DataLoaderDecorator>\n  );\n};"
+          ]
+        },
+        "data-data-list--data-list-with-loader-and-cards": {
+          "id": "data-data-list--data-list-with-loader-and-cards",
+          "name": "Data List With Loader And Cards",
+          "snippet": "const DataListWithLoaderAndCards = (args) => {\n  const { isSelectable, onSelectionChange, ...restArgs } = args;\n  const finalOnSelectionChange = isSelectable ? onSelectionChange : undefined;\n  const dataRenderer = createDataRenderer(!!finalOnSelectionChange, true);\n  return (\n    <DataLoaderDecorator>\n      {(props: CommonProps & WrapperProps<DataType>) => (\n        <DataListWithLoaderWrapper\n          props={{\n            ...props,\n            ...restArgs,\n            onSelectionChange: finalOnSelectionChange,\n          }}\n          dataRenderer={dataRenderer}\n        />\n      )}\n    </DataLoaderDecorator>\n  );\n};",
+          "template": [
+            "const DataListWithLoaderAndCards = (args) => {\n  const { isSelectable, onSelectionChange, ...restArgs } = args;\n  const finalOnSelectionChange = isSelectable ? onSelectionChange : undefined;\n  const dataRenderer = createDataRenderer(!!finalOnSelectionChange, true);\n  return (\n    <DataLoaderDecorator>\n      {(props: CommonProps & WrapperProps<DataType>) => (\n        <DataListWithLoaderWrapper\n          props={{\n            ...props,\n            ...restArgs,\n            onSelectionChange: finalOnSelectionChange,\n          }}\n          dataRenderer={dataRenderer}\n        />\n      )}\n    </DataLoaderDecorator>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

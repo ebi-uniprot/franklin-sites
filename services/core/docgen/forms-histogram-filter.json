@@ -1,0 +1,369 @@
+{
+  "components": {
+    "forms-histogram-filter": {
+      "id": "forms-histogram-filter",
+      "path": "./stories/HistogramFilter.stories.tsx",
+      "name": "HistogramFilterComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HistogramFilter",
+        "exportName": "HistogramFilter",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The left-most, smallest, value the histogram starts at irrespective of the\narray values. Defaults to min(values).",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/histogram-filter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/histogram-filter.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The right-most, largest, value the histogram ends at irrespective of the\narray values. Defaults to max(values).",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/histogram-filter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/histogram-filter.tsx"
+              }
+            ]
+          },
+          "values": {
+            "name": "values",
+            "required": true,
+            "type": {
+              "name": "number[]",
+              "element": {
+                "name": "number"
+              }
+            },
+            "description": "An array of values which the histogram is based on.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/histogram-filter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/histogram-filter.tsx"
+              }
+            ]
+          },
+          "unfilteredValues": {
+            "name": "unfilteredValues",
+            "required": false,
+            "type": {
+              "name": "number[]",
+              "element": {
+                "name": "number"
+              }
+            },
+            "description": "An array of unfiltered values which the histogram is based on.\n(useful to calculate max bin height)",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/histogram-filter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/histogram-filter.tsx"
+              }
+            ]
+          },
+          "selectedRange": {
+            "name": "selectedRange",
+            "required": true,
+            "type": {
+              "name": "Range"
+            },
+            "description": "A value which specifies the start and end points selected by the user.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/histogram-filter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/histogram-filter.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(range: Range) => unknown"
+            },
+            "description": "A callback that returns the selected and final (ie after drag) range.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/histogram-filter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/histogram-filter.tsx"
+              }
+            ]
+          },
+          "nBins": {
+            "name": "nBins",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Number of bins (intervals) which the values are allocated to.\nEach interval is of the size (max - min) / nBins. Defaults to 50.",
+            "defaultValue": {
+              "value": "30"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/histogram-filter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/histogram-filter.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The height in pixels of the bin with the most values. Defaults to 300.",
+            "defaultValue": {
+              "value": "50"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/histogram-filter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/histogram-filter.tsx"
+              }
+            ]
+          },
+          "unfilteredValuesShadow": {
+            "name": "unfilteredValuesShadow",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Display a shadow of the unfiltered data (opacity value)",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/histogram-filter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/histogram-filter.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Additional CSS classnames to apply (eg secondary, tertiary)",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/histogram-filter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/histogram-filter.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "min": {
+          "name": "min",
+          "description": "The left-most, smallest, value the histogram starts at irrespective of the\narray values. Defaults to min(values).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "The right-most, largest, value the histogram ends at irrespective of the\narray values. Defaults to max(values).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "values": {
+          "name": "values",
+          "description": "An array of values which the histogram is based on.",
+          "type": {
+            "required": true,
+            "raw": "number[]",
+            "name": "array",
+            "value": {
+              "name": "number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "number[]"
+            }
+          }
+        },
+        "unfilteredValues": {
+          "name": "unfilteredValues",
+          "description": "An array of unfiltered values which the histogram is based on.\n(useful to calculate max bin height)",
+          "type": {
+            "required": false,
+            "raw": "number[]",
+            "name": "array",
+            "value": {
+              "name": "number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "number[]"
+            }
+          }
+        },
+        "selectedRange": {
+          "name": "selectedRange",
+          "description": "A value which specifies the start and end points selected by the user.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Range"
+          },
+          "table": {
+            "type": {
+              "summary": "Range"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "A callback that returns the selected and final (ie after drag) range.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(range: Range) => unknown"
+          },
+          "table": {
+            "type": {
+              "summary": "(range: Range) => unknown"
+            }
+          }
+        },
+        "nBins": {
+          "name": "nBins",
+          "description": "Number of bins (intervals) which the values are allocated to.\nEach interval is of the size (max - min) / nBins. Defaults to 50.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "30"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "The height in pixels of the bin with the most values. Defaults to 300.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "50"
+            }
+          }
+        },
+        "unfilteredValuesShadow": {
+          "name": "unfilteredValuesShadow",
+          "description": "Display a shadow of the unfiltered data (opacity value)",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Additional CSS classnames to apply (eg secondary, tertiary)",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

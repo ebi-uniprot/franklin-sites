@@ -1,0 +1,31 @@
+{
+  "components": {
+    "forms-histogram-filter": {
+      "id": "forms-histogram-filter",
+      "name": "HistogramFilterComponent",
+      "path": "./stories/HistogramFilter.stories.tsx",
+      "import": "import { HistogramFilter as HistogramFilterComponent } from 'franklin-sites';\nimport { fn } from 'storybook/test';\nimport { getGaussianSample, getUniformSample } from '../src/mock-data/probability-distribution-sample';",
+      "stories": {
+        "forms-histogram-filter--gaussian": {
+          "id": "forms-histogram-filter--gaussian",
+          "name": "Gaussian",
+          "snippet": "const Gaussian = ({\n  values,\n  barGap,\n  color,\n  outRangeColor,\n  onRangeSelected,\n}: StoryProps) => {\n  const [selectedRange, setSelectedRange] = useState<Range>([min, max]);\n\n  const handleChange = (range: Range) => {\n    onRangeSelected(range);\n    setSelectedRange(range);\n  };\n\n  return (\n    <HistogramFilterComponent\n      values={values}\n      min={min}\n      max={max}\n      selectedRange={selectedRange}\n      onChange={handleChange}\n      style={\n        {\n          '--main-histogram-color': color,\n          '--out-range-histogram-color': outRangeColor,\n          '--histogram-bar-gap': barGap,\n        } as Style\n      }\n    />\n  );\n};",
+          "template": [
+            "const Gaussian = ({\n  values,\n  barGap,\n  color,\n  outRangeColor,\n  onRangeSelected,\n}: StoryProps) => {\n  const [selectedRange, setSelectedRange] = useState<Range>([min, max]);\n\n  const handleChange = (range: Range) => {\n    onRangeSelected(range);\n    setSelectedRange(range);\n  };\n\n  return (\n    <HistogramFilterComponent\n      values={values}\n      min={min}\n      max={max}\n      selectedRange={selectedRange}\n      onChange={handleChange}\n      style={\n        {\n          '--main-histogram-color': color,\n          '--out-range-histogram-color': outRangeColor,\n          '--histogram-bar-gap': barGap,\n        } as Style\n      }\n    />\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `max`, `min`, `nValues` could not be resolved statically."
+        },
+        "forms-histogram-filter--uniform": {
+          "id": "forms-histogram-filter--uniform",
+          "name": "Uniform",
+          "snippet": "const Uniform = ({\n  values,\n  barGap,\n  color,\n  outRangeColor,\n  onRangeSelected,\n}: StoryProps) => {\n  const [selectedRange, setSelectedRange] = useState<Range>([min, max]);\n\n  const handleChange = (range: Range) => {\n    onRangeSelected(range);\n    setSelectedRange(range);\n  };\n\n  return (\n    <HistogramFilterComponent\n      values={values}\n      min={min}\n      max={max}\n      selectedRange={selectedRange}\n      onChange={handleChange}\n      style={\n        {\n          '--main-histogram-color': color,\n          '--out-range-histogram-color': outRangeColor,\n          '--histogram-bar-gap': barGap,\n        } as Style\n      }\n    />\n  );\n};",
+          "template": [
+            "const Uniform = ({\n  values,\n  barGap,\n  color,\n  outRangeColor,\n  onRangeSelected,\n}: StoryProps) => {\n  const [selectedRange, setSelectedRange] = useState<Range>([min, max]);\n\n  const handleChange = (range: Range) => {\n    onRangeSelected(range);\n    setSelectedRange(range);\n  };\n\n  return (\n    <HistogramFilterComponent\n      values={values}\n      min={min}\n      max={max}\n      selectedRange={selectedRange}\n      onChange={handleChange}\n      style={\n        {\n          '--main-histogram-color': color,\n          '--out-range-histogram-color': outRangeColor,\n          '--histogram-bar-gap': barGap,\n        } as Style\n      }\n    />\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `min`, `max`, `nValues` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,216 @@
+{
+  "components": {
+    "layout-page-intro": {
+      "id": "layout-page-intro",
+      "path": "./stories/PageIntro.stories.tsx",
+      "name": "PageIntro",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PageIntro",
+        "exportName": "PageIntro",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "heading": {
+            "name": "heading",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The title",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageIntroProps",
+              "fileName": "src/components/page-intro.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/page-intro.tsx"
+              }
+            ]
+          },
+          "headingLevel": {
+            "name": "headingLevel",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+              "value": [
+                {
+                  "value": "\"h1\""
+                },
+                {
+                  "value": "\"h2\""
+                },
+                {
+                  "value": "\"h3\""
+                },
+                {
+                  "value": "\"h4\""
+                },
+                {
+                  "value": "\"h5\""
+                },
+                {
+                  "value": "\"h6\""
+                }
+              ]
+            },
+            "description": "The heading level",
+            "defaultValue": {
+              "value": "'h1'"
+            },
+            "parent": {
+              "name": "PageIntroProps",
+              "fileName": "src/components/page-intro.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/page-intro.tsx"
+              }
+            ]
+          },
+          "headingClassName": {
+            "name": "headingClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS classes to pass to the component heading",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageIntroProps",
+              "fileName": "src/components/page-intro.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/page-intro.tsx"
+              }
+            ]
+          },
+          "headingPostscript": {
+            "name": "headingPostscript",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Optional heading postscript to follow resultsCount",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageIntroProps",
+              "fileName": "src/components/page-intro.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/page-intro.tsx"
+              }
+            ]
+          },
+          "resultsCount": {
+            "name": "resultsCount",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Number of results",
+            "defaultValue": null,
+            "parent": {
+              "name": "PageIntroProps",
+              "fileName": "src/components/page-intro.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/page-intro.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "heading": {
+          "name": "heading",
+          "description": "The title",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "headingLevel": {
+          "name": "headingLevel",
+          "description": "The heading level",
+          "type": {
+            "required": false,
+            "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+            "name": "enum",
+            "value": [
+              "h1",
+              "h2",
+              "h3",
+              "h4",
+              "h5",
+              "h6"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\""
+            },
+            "defaultValue": {
+              "summary": "'h1'"
+            }
+          }
+        },
+        "headingClassName": {
+          "name": "headingClassName",
+          "description": "CSS classes to pass to the component heading",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "headingPostscript": {
+          "name": "headingPostscript",
+          "description": "Optional heading postscript to follow resultsCount",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "resultsCount": {
+          "name": "resultsCount",
+          "description": "Number of results",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

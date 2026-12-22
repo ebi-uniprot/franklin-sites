@@ -1,0 +1,36 @@
+{
+  "components": {
+    "visualisation": {
+      "id": "visualisation",
+      "name": "DoughnutChartComponent",
+      "path": "./stories/Doughnut.stories.tsx",
+      "stories": {
+        "visualisation--bubble": {
+          "id": "visualisation--bubble",
+          "name": "Bubble",
+          "snippet": "import { Bubble as BubbleComponent } from 'franklin-sites';\n\nconst Bubble = ({ children, size, color }) => (\n  <BubbleComponent\n    size={size}\n    style={\n      {\n        '--main-bubble-color': color,\n      } as CSSProperties\n    }\n  >\n    {children}\n  </BubbleComponent>\n);",
+          "template": [
+            "import { Bubble as BubbleComponent } from 'franklin-sites';\n\nconst Bubble = ({ children, size, color }) => (\n  <BubbleComponent\n    size={size}\n    style={\n      {\n        '--main-bubble-color': color,\n      } as CSSProperties\n    }\n  >\n    {children}\n  </BubbleComponent>\n);"
+          ]
+        },
+        "visualisation--bytes-number": {
+          "id": "visualisation--bytes-number",
+          "name": "Bytes Number",
+          "snippet": "import { BytesNumber as BytesNumberComponent } from 'franklin-sites';\n\nconst BytesNumber = ({ decimals, children }) => (\n  <BytesNumberComponent decimals={decimals}>{children}</BytesNumberComponent>\n);",
+          "template": [
+            "import { BytesNumber as BytesNumberComponent } from 'franklin-sites';\n\nconst BytesNumber = ({ decimals, children }) => (\n  <BytesNumberComponent decimals={decimals}>{children}</BytesNumberComponent>\n);"
+          ]
+        },
+        "visualisation--doughnut-chart": {
+          "id": "visualisation--doughnut-chart",
+          "name": "Doughnut Chart",
+          "snippet": "import { DoughnutChart as DoughnutChartComponent } from 'franklin-sites';\n\nconst DoughnutChart = ({ colorClass, bgColorClass, children, percent, size }) => (\n  <DoughnutChartComponent\n    percent={percent}\n    colorClass={colorClass}\n    bgColorClass={bgColorClass}\n    size={size}\n  >\n    {children}\n  </DoughnutChartComponent>\n);",
+          "template": [
+            "import { DoughnutChart as DoughnutChartComponent } from 'franklin-sites';\n\nconst DoughnutChart = ({ colorClass, bgColorClass, children, percent, size }) => (\n  <DoughnutChartComponent\n    percent={percent}\n    colorClass={colorClass}\n    bgColorClass={bgColorClass}\n    size={size}\n  >\n    {children}\n  </DoughnutChartComponent>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

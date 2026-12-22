@@ -1,0 +1,480 @@
+{
+  "components": {
+    "forms-tree-select": {
+      "id": "forms-tree-select",
+      "path": "./stories/TreeSelect.stories.tsx",
+      "name": "TS",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TreeSelect",
+        "exportName": "TreeSelect",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "openOnHover": {
+            "name": "openOnHover",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Open on pointer over (useful for dropdowns in header)",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownButtonProps",
+              "fileName": "src/components/dropdown-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/dropdown-button.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Flag to disable the button",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/button.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"button\" | \"submit\" | \"reset\"",
+              "value": [
+                {
+                  "value": "\"button\""
+                },
+                {
+                  "value": "\"submit\""
+                },
+                {
+                  "value": "\"reset\""
+                }
+              ]
+            },
+            "description": "Type to pass to the underlying <button></button>",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/button.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"tertiary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"tertiary\""
+                }
+              ]
+            },
+            "description": "Variant of the button",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/button.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Classnames to be added to the button",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/button.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "({ label: string; id: string; items: ({ label: string; id: string; items?: undefined; tags?: undefined; } | { label: string; id: string; items: { label: string; id: string; }[]; tags: string[]; })[]; } | { label: string; id: string; items?: undefined; } | { ...; })[]",
+              "element": {
+                "name": "{ label: string; id: string; items: ({ label: string; id: string; items?: undefined; tags?: undefined; } | { label: string; id: string; items: { label: string; id: string; }[]; tags: string[]; })[]; } | { label: string; id: string; items?: undefined; } | { ...; }"
+              }
+            },
+            "description": "The tree structure",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeSelectProps",
+              "fileName": "src/components/tree-select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tree-select.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": true,
+            "type": {
+              "name": "(item: Omit<{ label: string; id: string; items: ({ label: string; id: string; items?: undefined; tags?: undefined; } | { label: string; id: string; items: { label: string; id: string; }[]; tags: string[]; })[]; } | { label: string; id: string; items?: undefined; } | { ...; }, \"items\">) => void"
+            },
+            "description": "What happens when something is selected",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeSelectProps",
+              "fileName": "src/components/tree-select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tree-select.tsx"
+              }
+            ]
+          },
+          "autocomplete": {
+            "name": "autocomplete",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Contains autocomplete functionality to search through tree",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TreeSelectProps",
+              "fileName": "src/components/tree-select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tree-select.tsx"
+              }
+            ]
+          },
+          "autocompletePlaceholder": {
+            "name": "autocompletePlaceholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Placeholder for the autocomplete input box",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "TreeSelectProps",
+              "fileName": "src/components/tree-select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tree-select.tsx"
+              }
+            ]
+          },
+          "autocompleteFilter": {
+            "name": "autocompleteFilter",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TreeSelectProps",
+              "fileName": "src/components/tree-select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tree-select.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The displayed label on the button",
+            "defaultValue": null,
+            "parent": {
+              "name": "TreeSelectProps",
+              "fileName": "src/components/tree-select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tree-select.tsx"
+              }
+            ]
+          },
+          "defaultActiveNodes": {
+            "name": "defaultActiveNodes",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Array of default active nodes for initialisation",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "TreeSelectProps",
+              "fileName": "src/components/tree-select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tree-select.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "openOnHover": {
+          "name": "openOnHover",
+          "description": "Open on pointer over (useful for dropdowns in header)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Flag to disable the button",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "Type to pass to the underlying <button></button>",
+          "type": {
+            "required": false,
+            "raw": "\"button\" | \"submit\" | \"reset\"",
+            "name": "enum",
+            "value": [
+              "button",
+              "submit",
+              "reset"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"button\" | \"submit\" | \"reset\""
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Variant of the button",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"tertiary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "tertiary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"tertiary\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Classnames to be added to the button",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "The tree structure",
+          "type": {
+            "required": true,
+            "raw": "({ label: string; id: string; items: ({ label: string; id: string; items?: undefined; tags?: undefined; } | { label: string; id: string; items: { label: string; id: string; }[]; tags: string[]; })[]; } | { label: string; id: string; items?: undefined; } | { ...; })[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ label: string; id: string; items: ({ label: string; id: string; items?: undefined; tags?: undefined; } | { label: string; id: string; items: { label: string; id: string; }[]; tags: string[]; })[]; } | { label: string; id: string; items?: undefined; } | { ...; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "({ label: string; id: string; items: ({ label: string; id: string; items?: undefined; tags?: undefined; } | { label: string; id: string; items: { label: string; id: string; }[]; tags: string[]; })[]; } | { label: string; id: string; items?: undefined; } | { ...; })[]"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "What happens when something is selected",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(item: Omit<{ label: string; id: string; items: ({ label: string; id: string; items?: undefined; tags?: undefined; } | { label: string; id: string; items: { label: string; id: string; }[]; tags: string[]; })[]; } | { label: string; id: string; items?: undefined; } | { ...; }, \"items\">) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(item: Omit<{ label: string; id: string; items: ({ label: string; id: string; items?: undefined; tags?: undefined; } | { label: string; id: string; items: { label: string; id: string; }[]; tags: string[]; })[]; } | { label: string; id: string; items?: undefined; } | { ...; }, \"items\">) => void"
+            }
+          }
+        },
+        "autocomplete": {
+          "name": "autocomplete",
+          "description": "Contains autocomplete functionality to search through tree",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "autocompletePlaceholder": {
+          "name": "autocompletePlaceholder",
+          "description": "Placeholder for the autocomplete input box",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "autocompleteFilter": {
+          "name": "autocompleteFilter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The displayed label on the button",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "defaultActiveNodes": {
+          "name": "defaultActiveNodes",
+          "description": "Array of default active nodes for initialisation",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

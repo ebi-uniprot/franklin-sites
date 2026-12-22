@@ -1,0 +1,29 @@
+{
+  "components": {
+    "visualisation-long-number": {
+      "id": "visualisation-long-number",
+      "name": "Longnumber",
+      "path": "./stories/LongNumber.stories.tsx",
+      "import": "import { LongNumber as LongNumberComponent } from 'franklin-sites';",
+      "stories": {
+        "visualisation-long-number--long-number": {
+          "id": "visualisation-long-number--long-number",
+          "name": "Long Number",
+          "snippet": "const LongNumber = () => (\n  <LongNumberComponent>{1000000000}</LongNumberComponent>\n);",
+          "template": [
+            "const LongNumber = () => (\n  <LongNumberComponent>{1000000000}</LongNumberComponent>\n);"
+          ]
+        },
+        "visualisation-long-number--short-number": {
+          "id": "visualisation-long-number--short-number",
+          "name": "Short Number",
+          "snippet": "const ShortNumber = () => (\n  <LongNumberComponent>{100}</LongNumberComponent>\n);",
+          "template": [
+            "const ShortNumber = () => (\n  <LongNumberComponent>{100}</LongNumberComponent>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,203 @@
+{
+  "components": {
+    "forms-search-input": {
+      "id": "forms-search-input",
+      "path": "./stories/SearchInput.stories.tsx",
+      "name": "SearchInput",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SearchInput",
+        "exportName": "SearchInput",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | (string & readonly string[]) | undefined"
+            },
+            "description": "The value to display in the text input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/search-input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/search-input.tsx"
+              },
+              {
+                "name": "InputHTMLAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "ChangeEventHandler<HTMLInputElement> & ChangeEventHandler<HTMLInputElement, HTMLInputElement>"
+            },
+            "description": "Value change callback for the text input component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/search-input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/search-input.tsx"
+              },
+              {
+                "name": "InputHTMLAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onKeyDown": {
+            "name": "onKeyDown",
+            "required": false,
+            "type": {
+              "name": "((event: KeyboardEvent<HTMLInputElement>) => void) & KeyboardEventHandler<HTMLInputElement>"
+            },
+            "description": "Key pressed callback for the text input component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/search-input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/search-input.tsx"
+              },
+              {
+                "name": "DOMAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text to place in the text input component in the absence of value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/search-input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/search-input.tsx"
+              },
+              {
+                "name": "InputHTMLAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Text to place in the text input component in the absence of value.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/search-input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/search-input.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "The value to display in the text input.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | (string & readonly string[]) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | (string & readonly string[]) | undefined"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Value change callback for the text input component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ChangeEventHandler<HTMLInputElement> & ChangeEventHandler<HTMLInputElement, HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "ChangeEventHandler<HTMLInputElement> & ChangeEventHandler<HTMLInputElement, HTMLInputElement>"
+            }
+          }
+        },
+        "onKeyDown": {
+          "name": "onKeyDown",
+          "description": "Key pressed callback for the text input component.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "((event: KeyboardEvent<HTMLInputElement>) => void) & KeyboardEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "((event: KeyboardEvent<HTMLInputElement>) => void) & KeyboardEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "Text to place in the text input component in the absence of value.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "Text to place in the text input component in the absence of value.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

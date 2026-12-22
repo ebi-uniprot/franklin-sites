@@ -1,0 +1,84 @@
+{
+  "components": {
+    "forms-dropdown": {
+      "id": "forms-dropdown",
+      "path": "./stories/DropdownControlled.stories.tsx",
+      "name": "ControlledDropdownComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ControlledDropdown",
+        "exportName": "ControlledDropdown",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "visibleElement": {
+            "name": "visibleElement",
+            "required": true,
+            "type": {
+              "name": "ReactElement<unknown, string | JSXElementConstructor<any>>"
+            },
+            "description": "Element always visible used to open and close the dropdown",
+            "defaultValue": null,
+            "parent": {
+              "name": "ControlledDropdownProps",
+              "fileName": "src/components/dropdown-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/dropdown-button.tsx"
+              }
+            ]
+          },
+          "expanded": {
+            "name": "expanded",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the dropdown is open or closed",
+            "defaultValue": null,
+            "parent": {
+              "name": "ControlledDropdownProps",
+              "fileName": "src/components/dropdown-button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/dropdown-button.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "visibleElement": {
+          "name": "visibleElement",
+          "description": "Element always visible used to open and close the dropdown",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactElement<unknown, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<unknown, string | JSXElementConstructor<any>>"
+            }
+          }
+        },
+        "expanded": {
+          "name": "expanded",
+          "description": "Whether the dropdown is open or closed",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

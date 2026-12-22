@@ -1,0 +1,21 @@
+{
+  "components": {
+    "data-decorated-list-item": {
+      "id": "data-decorated-list-item",
+      "name": "DecoratedListItemComponent",
+      "path": "./stories/DecoratedListItem.stories.tsx",
+      "import": "import { DecoratedListItem as DecoratedListItemComponent } from 'franklin-sites';",
+      "stories": {
+        "data-decorated-list-item--decorated-list-item": {
+          "id": "data-decorated-list-item--decorated-list-item",
+          "name": "Decorated List Item",
+          "snippet": "const DecoratedListItem = ({ compact, altStyle }) => (\n  <div className=\"uniprot-grid\">\n    {data.map((i) => (\n      <div key={i.title} className=\"uniprot-grid-cell--span-3\">\n        <DecoratedListItemComponent\n          compact={compact}\n          altStyle={altStyle}\n          link={i.link}\n        >\n          <h3>{i.title}</h3>\n        </DecoratedListItemComponent>\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const DecoratedListItem = ({ compact, altStyle }) => (\n  <div className=\"uniprot-grid\">\n    {data.map((i) => (\n      <div key={i.title} className=\"uniprot-grid-cell--span-3\">\n        <DecoratedListItemComponent\n          compact={compact}\n          altStyle={altStyle}\n          link={i.link}\n        >\n          <h3>{i.title}</h3>\n        </DecoratedListItemComponent>\n      </div>\n    ))}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

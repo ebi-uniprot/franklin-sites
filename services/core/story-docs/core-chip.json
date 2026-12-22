@@ -1,0 +1,21 @@
+{
+  "components": {
+    "core-chip": {
+      "id": "core-chip",
+      "name": "ChipComponent",
+      "path": "./stories/Chips.stories.tsx",
+      "import": "import { Chip as ChipComponent } from 'franklin-sites';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "core-chip--chip": {
+          "id": "core-chip--chip",
+          "name": "Chip",
+          "snippet": "const Chip = ({\n  title,\n  compact,\n  className,\n  disabled,\n  color,\n  removable,\n  onClick,\n  onKeyPress,\n  onRemove,\n}) => (\n  <ChipComponent\n    title={title}\n    compact={compact}\n    disabled={disabled}\n    className={className}\n    onClick={onClick}\n    onKeyPress={onKeyPress}\n    onRemove={removable ? onRemove : undefined}\n    style={\n      {\n        '--main-chip-color': color,\n      } as Style\n    }\n  >\n    Chip content\n  </ChipComponent>\n);",
+          "template": [
+            "const Chip = ({\n  title,\n  compact,\n  className,\n  disabled,\n  color,\n  removable,\n  onClick,\n  onKeyPress,\n  onRemove,\n}) => (\n  <ChipComponent\n    title={title}\n    compact={compact}\n    disabled={disabled}\n    className={className}\n    onClick={onClick}\n    onKeyPress={onKeyPress}\n    onRemove={removable ? onRemove : undefined}\n    style={\n      {\n        '--main-chip-color': color,\n      } as Style\n    }\n  >\n    Chip content\n  </ChipComponent>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

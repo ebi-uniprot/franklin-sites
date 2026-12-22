@@ -1,0 +1,21 @@
+{
+  "components": {
+    "layout-message": {
+      "id": "layout-message",
+      "name": "Message",
+      "path": "./stories/Message.stories.tsx",
+      "import": "import { Message as MessageComponent } from 'franklin-sites';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "layout-message--message": {
+          "id": "layout-message--message",
+          "name": "Message",
+          "snippet": "const Message = ({ level, dismissable, subtitle, onDismiss }) => (\n  <MessageComponent\n    level={level}\n    heading={<h3>Lipsum generator</h3>}\n    subtitle={subtitle}\n    onDismiss={dismissable ? onDismiss : undefined}\n  >\n    <small>{getLipsumSentences()}</small>\n  </MessageComponent>\n);",
+          "template": [
+            "const Message = ({ level, dismissable, subtitle, onDismiss }) => (\n  <MessageComponent\n    level={level}\n    heading={<h3>Lipsum generator</h3>}\n    subtitle={subtitle}\n    onDismiss={dismissable ? onDismiss : undefined}\n  >\n    <small>{getLipsumSentences()}</small>\n  </MessageComponent>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

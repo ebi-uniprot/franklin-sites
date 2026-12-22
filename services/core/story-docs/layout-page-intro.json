@@ -1,0 +1,21 @@
+{
+  "components": {
+    "layout-page-intro": {
+      "id": "layout-page-intro",
+      "name": "PageIntro",
+      "path": "./stories/PageIntro.stories.tsx",
+      "import": "import { PageIntro as PageIntroComponent } from 'franklin-sites';",
+      "stories": {
+        "layout-page-intro--message": {
+          "id": "layout-page-intro--message",
+          "name": "Message",
+          "snippet": "const Message = ({ headingPostscript }) => (\n  <PageIntroComponent\n    heading=\"UniProt\"\n    resultsCount={1000}\n    headingPostscript={headingPostscript}\n  >\n    {getLipsumSentences()}\n  </PageIntroComponent>\n);",
+          "template": [
+            "const Message = ({ headingPostscript }) => (\n  <PageIntroComponent\n    heading=\"UniProt\"\n    resultsCount={1000}\n    headingPostscript={headingPostscript}\n  >\n    {getLipsumSentences()}\n  </PageIntroComponent>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

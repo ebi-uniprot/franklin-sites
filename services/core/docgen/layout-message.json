@@ -1,0 +1,241 @@
+{
+  "components": {
+    "layout-message": {
+      "id": "layout-message",
+      "path": "./stories/Message.stories.tsx",
+      "name": "Message",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Message",
+        "exportName": "Message",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "level": {
+            "name": "level",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"warning\" | \"failure\" | \"success\" | \"info\"",
+              "value": [
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"failure\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"info\""
+                }
+              ]
+            },
+            "description": "The message level: 'warning', 'failure', 'success', 'info' (default)",
+            "defaultValue": {
+              "value": "'info'"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/message.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/message.tsx"
+              }
+            ]
+          },
+          "heading": {
+            "name": "heading",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The title of the message",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/message.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/message.tsx"
+              }
+            ]
+          },
+          "subtitle": {
+            "name": "subtitle",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content to appear underneath of the main message",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/message.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/message.tsx"
+              }
+            ]
+          },
+          "onDismiss": {
+            "name": "onDismiss",
+            "required": false,
+            "type": {
+              "name": "(event: MouseEvent<Element, MouseEvent>) => void"
+            },
+            "description": "Whether the message can be closed or not",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/message.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/message.tsx"
+              }
+            ]
+          },
+          "noIcon": {
+            "name": "noIcon",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "To hide the default message icon",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/message.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/message.tsx"
+              }
+            ]
+          },
+          "noShadow": {
+            "name": "noShadow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "To hide the default box shadow",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/message.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/message.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "level": {
+          "name": "level",
+          "description": "The message level: 'warning', 'failure', 'success', 'info' (default)",
+          "type": {
+            "required": false,
+            "raw": "\"warning\" | \"failure\" | \"success\" | \"info\"",
+            "name": "enum",
+            "value": [
+              "warning",
+              "failure",
+              "success",
+              "info"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"warning\" | \"failure\" | \"success\" | \"info\""
+            },
+            "defaultValue": {
+              "summary": "'info'"
+            }
+          }
+        },
+        "heading": {
+          "name": "heading",
+          "description": "The title of the message",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "description": "The content to appear underneath of the main message",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onDismiss": {
+          "name": "onDismiss",
+          "description": "Whether the message can be closed or not",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: MouseEvent<Element, MouseEvent>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: MouseEvent<Element, MouseEvent>) => void"
+            }
+          }
+        },
+        "noIcon": {
+          "name": "noIcon",
+          "description": "To hide the default message icon",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "noShadow": {
+          "name": "noShadow",
+          "description": "To hide the default box shadow",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

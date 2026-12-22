@@ -1,0 +1,21 @@
+{
+  "components": {
+    "biocomponents-evidence-tag": {
+      "id": "biocomponents-evidence-tag",
+      "name": "EvidenceTagComponent",
+      "path": "./stories/EvidenceTag.stories.tsx",
+      "import": "import {\n  EvidenceTag as EvidenceTagComponent,\n  EvidenceTagIcon,\n  HelpIcon,\n  InformationIcon,\n} from 'franklin-sites';",
+      "stories": {
+        "biocomponents-evidence-tag--evidence-tag": {
+          "id": "biocomponents-evidence-tag--evidence-tag",
+          "name": "Evidence Tag",
+          "snippet": "const EvidenceTag = ({ label, iconComponent }) => (\n  <EvidenceTagComponent label={label} iconComponent={iconComponent}>\n    <div>\n      <h5>Some title</h5>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n    </div>\n  </EvidenceTagComponent>\n);",
+          "template": [
+            "const EvidenceTag = ({ label, iconComponent }) => (\n  <EvidenceTagComponent label={label} iconComponent={iconComponent}>\n    <div>\n      <h5>Some title</h5>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n      <p>{getLipsumSentences()}</p>\n    </div>\n  </EvidenceTagComponent>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

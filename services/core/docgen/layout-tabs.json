@@ -1,0 +1,122 @@
+{
+  "components": {
+    "layout-tabs": {
+      "id": "layout-tabs",
+      "path": "./stories/Tabs.stories.tsx",
+      "name": "Tabs",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tabs",
+        "exportName": "Tabs",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactElement<TabProps, string | JSXElementConstructor<any>> | (ReactElement<TabProps, string | JSXElementConstructor<any>> | null)[] | null"
+            },
+            "description": "<Tab> elements defining the content and title of each tab",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tabs.tsx"
+              }
+            ]
+          },
+          "active": {
+            "name": "active",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "Optional way of controling the tabs from the outside of this component by\nassigning here a value corresponding to an 'id' prop of one of the child\n<Tab>",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tabs.tsx"
+              }
+            ]
+          },
+          "bordered": {
+            "name": "bordered",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Optional bordered styling of tab headers",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tabs.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "<Tab> elements defining the content and title of each tab",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactElement<TabProps, string | JSXElementConstructor<any>> | (ReactElement<TabProps, string | JSXElementConstructor<any>> | null)[] | null"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<TabProps, string | JSXElementConstructor<any>> | (ReactElement<TabProps, string | JSXElementConstructor<any>> | null)[] | null"
+            }
+          }
+        },
+        "active": {
+          "name": "active",
+          "description": "Optional way of controling the tabs from the outside of this component by\nassigning here a value corresponding to an 'id' prop of one of the child\n<Tab>",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            }
+          }
+        },
+        "bordered": {
+          "name": "bordered",
+          "description": "Optional bordered styling of tab headers",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

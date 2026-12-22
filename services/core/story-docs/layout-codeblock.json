@@ -1,0 +1,21 @@
+{
+  "components": {
+    "layout-codeblock": {
+      "id": "layout-codeblock",
+      "name": "CodeBlockComponent",
+      "path": "./stories/CodeBlock.stories.tsx",
+      "import": "import { CodeBlock as CodeBlockComponent } from 'franklin-sites';",
+      "stories": {
+        "layout-codeblock--code-block": {
+          "id": "layout-codeblock--code-block",
+          "name": "Code Block",
+          "snippet": "const CodeBlock = ({ lightMode }) => (\n  <CodeBlockComponent lightMode={lightMode}>{li}</CodeBlockComponent>\n);",
+          "template": [
+            "const CodeBlock = ({ lightMode }) => (\n  <CodeBlockComponent lightMode={lightMode}>{li}</CodeBlockComponent>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "layout-hero-container": {
+      "id": "layout-hero-container",
+      "name": "HeroContainerComponent",
+      "path": "./stories/HeroContainer.stories.tsx",
+      "import": "import { HeroContainer as HeroContainerComponent } from 'franklin-sites';",
+      "stories": {
+        "layout-hero-container--hero-container": {
+          "id": "layout-hero-container--hero-container",
+          "name": "Hero Container",
+          "snippet": "const HeroContainer = ({ headingContent, noSidePadding }) => (\n  <HeroContainerComponent\n    headingContent={headingContent}\n    noSidePadding={noSidePadding}\n  >\n    {loremIpsum({ count: 25, units: 'words' })}\n  </HeroContainerComponent>\n);",
+          "template": [
+            "const HeroContainer = ({ headingContent, noSidePadding }) => (\n  <HeroContainerComponent\n    headingContent={headingContent}\n    noSidePadding={noSidePadding}\n  >\n    {loremIpsum({ count: 25, units: 'words' })}\n  </HeroContainerComponent>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

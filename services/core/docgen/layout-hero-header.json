@@ -1,0 +1,155 @@
+{
+  "components": {
+    "layout-hero-header": {
+      "id": "layout-hero-header",
+      "path": "./stories/HeroHeader.stories.tsx",
+      "name": "HH",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroHeader",
+        "exportName": "HeroHeader",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The title of the hero header",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "HeroHeaderProps",
+              "fileName": "src/components/hero-header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/hero-header.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the hero header",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroHeaderProps",
+              "fileName": "src/components/hero-header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/hero-header.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "An optional footer, displayed at the bottom",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroHeaderProps",
+              "fileName": "src/components/hero-header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/hero-header.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "An optional class name",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroHeaderProps",
+              "fileName": "src/components/hero-header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/hero-header.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "The title of the hero header",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The content of the hero header",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "An optional footer, displayed at the bottom",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "An optional class name",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

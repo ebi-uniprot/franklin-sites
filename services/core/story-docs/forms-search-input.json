@@ -1,0 +1,21 @@
+{
+  "components": {
+    "forms-search-input": {
+      "id": "forms-search-input",
+      "name": "SearchInput",
+      "path": "./stories/SearchInput.stories.tsx",
+      "import": "import { SearchInput as SI } from 'franklin-sites';",
+      "stories": {
+        "forms-search-input--search-input": {
+          "id": "forms-search-input--search-input",
+          "name": "Search Input",
+          "snippet": "const SearchInput = () => {\n  const [value, setValue] = useState('');\n\n  return (\n    <SI\n      placeholder=\"Search\"\n      value={value}\n      onChange={(e) => setValue(e.target.value)}\n    />\n  );\n};",
+          "template": [
+            "const SearchInput = () => {\n  const [value, setValue] = useState('');\n\n  return (\n    <SI\n      placeholder=\"Search\"\n      value={value}\n      onChange={(e) => setValue(e.target.value)}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,47 @@
+{
+  "components": {
+    "data-ellipsis-reveal": {
+      "id": "data-ellipsis-reveal",
+      "path": "./stories/EllipsisReveal.stories.tsx",
+      "name": "EllipsisReveal",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EllipsisReveal",
+        "exportName": "EllipsisReveal",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "contextKey": {
+            "name": "contextKey",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ellipsis-reveal.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "contextKey": {
+          "name": "contextKey",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

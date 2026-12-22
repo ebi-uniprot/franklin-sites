@@ -1,0 +1,36 @@
+{
+  "components": {
+    "layout-sliding-panel": {
+      "id": "layout-sliding-panel",
+      "name": "SlidingPanelComponent as SlidingPanelLR",
+      "path": "./stories/SlidingPanelsWithArrow.stories.tsx",
+      "stories": {
+        "layout-sliding-panel--sliding-panel": {
+          "id": "layout-sliding-panel--sliding-panel",
+          "name": "Sliding Panel",
+          "snippet": "import { SlidingPanel as SlidingPanelComponent } from 'franklin-sites';\nimport { fn } from 'storybook/test';\n\nconst SlidingPanel = ({ title, position, size, onClose }) => (\n  <SlidingPanelComponent\n    title={title}\n    position={position}\n    size={size}\n    onClose={onClose}\n    pathname=\"#\"\n  >\n    {loremIpsum({ count: 25 })}\n  </SlidingPanelComponent>\n);",
+          "template": [
+            "import { SlidingPanel as SlidingPanelComponent } from 'franklin-sites';\nimport { fn } from 'storybook/test';\n\nconst SlidingPanel = ({ title, position, size, onClose }) => (\n  <SlidingPanelComponent\n    title={title}\n    position={position}\n    size={size}\n    onClose={onClose}\n    pathname=\"#\"\n  >\n    {loremIpsum({ count: 25 })}\n  </SlidingPanelComponent>\n);"
+          ]
+        },
+        "layout-sliding-panel--sliding-panel-in-sliding-panel": {
+          "id": "layout-sliding-panel--sliding-panel-in-sliding-panel",
+          "name": "Sliding Panel In Sliding Panel",
+          "snippet": "import { Button, SlidingPanel as SlidingPanelComponent } from 'franklin-sites';\nimport { fn } from 'storybook/test';\n\nconst SlidingPanelInSlidingPanel = (props) => <SlidingPanelInSlidingPanelRender {...props} />;",
+          "template": [
+            "import { Button, SlidingPanel as SlidingPanelComponent } from 'franklin-sites';\nimport { fn } from 'storybook/test';\n\nconst SlidingPanelInSlidingPanel = (props) => <SlidingPanelInSlidingPanelRender {...props} />;"
+          ]
+        },
+        "layout-sliding-panel--sliding-panel-with-arrow": {
+          "id": "layout-sliding-panel--sliding-panel-with-arrow",
+          "name": "Sliding Panel With Arrow",
+          "snippet": "import { Button, SlidingPanel as SlidingPanelComponent } from 'franklin-sites';\nimport { fn } from 'storybook/test';\n\nconst SlidingPanelWithArrow = (props) => <SlidingPanelsWithArrowRender {...props} />;",
+          "template": [
+            "import { Button, SlidingPanel as SlidingPanelComponent } from 'franklin-sites';\nimport { fn } from 'storybook/test';\n\nconst SlidingPanelWithArrow = (props) => <SlidingPanelsWithArrowRender {...props} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "forms-main-search": {
+      "id": "forms-main-search",
+      "name": "MainSearchComponent",
+      "path": "./stories/MainSearch.stories.tsx",
+      "import": "import { MainSearchComponent } from 'franklin-sites';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "forms-main-search--main-search": {
+          "id": "forms-main-search--main-search",
+          "name": "Main Search",
+          "snippet": "const MainSearch = ({\n  withNamespace,\n  withSecondaryButtons,\n  onAdvancedClick,\n  onListClick,\n  onSubmit,\n}: StoryProps) => {\n  const [searchTerm, setSearchTerm] = useState('');\n  const [namespace, setNamespace] = useState('uniprotkb');\n\n  const props: Partial<MainSearchProps> = {};\n  if (withNamespace) {\n    props.namespaces = namespaces;\n    props.selectedNamespace = namespace;\n    props.onNamespaceChange = (value) => setNamespace(value);\n  }\n  if (withSecondaryButtons) {\n    props.secondaryButtons = [\n      { label: 'Advanced', action: onAdvancedClick },\n      { label: 'List', action: onListClick },\n    ];\n  }\n  return (\n    <MainSearchComponent\n      searchTerm={searchTerm}\n      onTextChange={(value) => setSearchTerm(value)}\n      onSubmit={onSubmit}\n      {...props}\n    />\n  );\n};",
+          "template": [
+            "const MainSearch = ({\n  withNamespace,\n  withSecondaryButtons,\n  onAdvancedClick,\n  onListClick,\n  onSubmit,\n}: StoryProps) => {\n  const [searchTerm, setSearchTerm] = useState('');\n  const [namespace, setNamespace] = useState('uniprotkb');\n\n  const props: Partial<MainSearchProps> = {};\n  if (withNamespace) {\n    props.namespaces = namespaces;\n    props.selectedNamespace = namespace;\n    props.onNamespaceChange = (value) => setNamespace(value);\n  }\n  if (withSecondaryButtons) {\n    props.secondaryButtons = [\n      { label: 'Advanced', action: onAdvancedClick },\n      { label: 'List', action: onListClick },\n    ];\n  }\n  return (\n    <MainSearchComponent\n      searchTerm={searchTerm}\n      onTextChange={(value) => setSearchTerm(value)}\n      onSubmit={onSubmit}\n      {...props}\n    />\n  );\n};"
+          ]
+        },
+        "forms-main-search--hero-header": {
+          "id": "forms-main-search--hero-header",
+          "name": "Hero Header",
+          "snippet": "const HeroHeader = ({\n  withNamespace,\n  withSecondaryButtons,\n  onAdvancedClick,\n  onListClick,\n  onSubmit,\n}: StoryProps) => {\n  const [searchTerm, setSearchTerm] = useState('');\n  const [namespace, setNamespace] = useState('uniprotkb');\n\n  const props: Partial<MainSearchProps> = {};\n  if (withNamespace) {\n    props.namespaces = namespaces;\n    props.selectedNamespace = namespace;\n    props.onNamespaceChange = (value) => setNamespace(value);\n  }\n  if (withSecondaryButtons) {\n    props.secondaryButtons = [\n      { label: 'Advanced', action: onAdvancedClick },\n      { label: 'List', action: onListClick },\n    ];\n  }\n  return (\n    <MainSearchComponent\n      searchTerm={searchTerm}\n      onTextChange={(value) => setSearchTerm(value)}\n      onSubmit={onSubmit}\n      {...props}\n    />\n  );\n};",
+          "template": [
+            "const HeroHeader = ({\n  withNamespace,\n  withSecondaryButtons,\n  onAdvancedClick,\n  onListClick,\n  onSubmit,\n}: StoryProps) => {\n  const [searchTerm, setSearchTerm] = useState('');\n  const [namespace, setNamespace] = useState('uniprotkb');\n\n  const props: Partial<MainSearchProps> = {};\n  if (withNamespace) {\n    props.namespaces = namespaces;\n    props.selectedNamespace = namespace;\n    props.onNamespaceChange = (value) => setNamespace(value);\n  }\n  if (withSecondaryButtons) {\n    props.secondaryButtons = [\n      { label: 'Advanced', action: onAdvancedClick },\n      { label: 'List', action: onListClick },\n    ];\n  }\n  return (\n    <MainSearchComponent\n      searchTerm={searchTerm}\n      onTextChange={(value) => setSearchTerm(value)}\n      onSubmit={onSubmit}\n      {...props}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

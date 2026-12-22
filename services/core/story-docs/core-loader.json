@@ -1,0 +1,21 @@
+{
+  "components": {
+    "core-loader": {
+      "id": "core-loader",
+      "name": "LoaderComponent",
+      "path": "./stories/Loader.stories.tsx",
+      "import": "import { Loader as LoaderComponent } from 'franklin-sites';",
+      "stories": {
+        "core-loader--hero-header": {
+          "id": "core-loader--hero-header",
+          "name": "Hero Header",
+          "snippet": "const HeroHeader = ({ progress }) => (\n  <div style={{ width: '100%', height: '300px', background: 'lightblue' }}>\n    <LoaderComponent progress={progress} />\n  </div>\n);",
+          "template": [
+            "const HeroHeader = ({ progress }) => (\n  <div style={{ width: '100%', height: '300px', background: 'lightblue' }}>\n    <LoaderComponent progress={progress} />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

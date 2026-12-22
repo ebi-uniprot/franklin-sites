@@ -1,0 +1,463 @@
+{
+  "components": {
+    "biocomponents-sequence": {
+      "id": "biocomponents-sequence",
+      "path": "./stories/Sequence.stories.tsx",
+      "name": "SequenceComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Sequence",
+        "exportName": "Sequence",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "sequence": {
+            "name": "sequence",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The sequence",
+            "defaultValue": null,
+            "parent": {
+              "name": "SequenceProps",
+              "fileName": "src/components/sequence.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence.tsx"
+              }
+            ]
+          },
+          "accession": {
+            "name": "accession",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The accession corresponding to the sequence",
+            "defaultValue": null,
+            "parent": {
+              "name": "SequenceProps",
+              "fileName": "src/components/sequence.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence.tsx"
+              }
+            ]
+          },
+          "onShowSequence": {
+            "name": "onShowSequence",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Action triggered when the \"Show sequence\" button is clicked.\nThis button will be displayed by default if no sequence is passed\ndown to the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SequenceProps",
+              "fileName": "src/components/sequence.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence.tsx"
+              }
+            ]
+          },
+          "isCollapsible": {
+            "name": "isCollapsible",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Display option to show/hide the sequence. If no sequence is\nprovided and `onShowSequence` is defined, this defaults to \"true\"",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SequenceProps",
+              "fileName": "src/components/sequence.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence.tsx"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If the sequence is loading, display a spinner in the button",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SequenceProps",
+              "fileName": "src/components/sequence.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence.tsx"
+              }
+            ]
+          },
+          "infoData": {
+            "name": "infoData",
+            "required": false,
+            "type": {
+              "name": "InfoListItem[]",
+              "element": {
+                "name": "InfoListItem"
+              }
+            },
+            "description": "Data to be displayed in an InfoData component above the sequence",
+            "defaultValue": null,
+            "parent": {
+              "name": "SequenceProps",
+              "fileName": "src/components/sequence.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence.tsx"
+              }
+            ]
+          },
+          "downloadUrl": {
+            "name": "downloadUrl",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The URL to download the isoform sequence",
+            "defaultValue": null,
+            "parent": {
+              "name": "SequenceProps",
+              "fileName": "src/components/sequence.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence.tsx"
+              }
+            ]
+          },
+          "onBlastClick": {
+            "name": "onBlastClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Callback which is fired when the BLAST button is clicked. If no callback\nis provided then no BLAST button will be displayed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SequenceProps",
+              "fileName": "src/components/sequence.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence.tsx"
+              }
+            ]
+          },
+          "addToBasketButton": {
+            "name": "addToBasketButton",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Callback which is fired when the Add button is clicked. If no callback\nis provided then no Add button will be displayed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SequenceProps",
+              "fileName": "src/components/sequence.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence.tsx"
+              }
+            ]
+          },
+          "showActionBar": {
+            "name": "showActionBar",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "SequenceProps",
+              "fileName": "src/components/sequence.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence.tsx"
+              }
+            ]
+          },
+          "onCopy": {
+            "name": "onCopy",
+            "required": false,
+            "type": {
+              "name": "(copied: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SequenceProps",
+              "fileName": "src/components/sequence.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence.tsx"
+              }
+            ]
+          },
+          "sequenceTools": {
+            "name": "sequenceTools",
+            "required": false,
+            "type": {
+              "name": "(\"ProtParam\" | \"ProtScale\" | \"Compute pI/Mw\" | \"PeptideMass\" | \"PeptideCutter\")[]",
+              "element": {
+                "name": "enum",
+                "raw": "\"Compute pI/Mw\" | \"PeptideCutter\" | \"PeptideMass\" | \"ProtParam\" | \"ProtScale\"",
+                "value": [
+                  {
+                    "value": "\"Compute pI/Mw\""
+                  },
+                  {
+                    "value": "\"PeptideCutter\""
+                  },
+                  {
+                    "value": "\"PeptideMass\""
+                  },
+                  {
+                    "value": "\"ProtParam\""
+                  },
+                  {
+                    "value": "\"ProtScale\""
+                  }
+                ]
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SequenceProps",
+              "fileName": "src/components/sequence.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "sequence": {
+          "name": "sequence",
+          "description": "The sequence",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "accession": {
+          "name": "accession",
+          "description": "The accession corresponding to the sequence",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onShowSequence": {
+          "name": "onShowSequence",
+          "description": "Action triggered when the \"Show sequence\" button is clicked.\nThis button will be displayed by default if no sequence is passed\ndown to the component.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "isCollapsible": {
+          "name": "isCollapsible",
+          "description": "Display option to show/hide the sequence. If no sequence is\nprovided and `onShowSequence` is defined, this defaults to \"true\"",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "If the sequence is loading, display a spinner in the button",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "infoData": {
+          "name": "infoData",
+          "description": "Data to be displayed in an InfoData component above the sequence",
+          "type": {
+            "required": false,
+            "raw": "InfoListItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "InfoListItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "InfoListItem[]"
+            }
+          }
+        },
+        "downloadUrl": {
+          "name": "downloadUrl",
+          "description": "The URL to download the isoform sequence",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onBlastClick": {
+          "name": "onBlastClick",
+          "description": "Callback which is fired when the BLAST button is clicked. If no callback\nis provided then no BLAST button will be displayed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "addToBasketButton": {
+          "name": "addToBasketButton",
+          "description": "Callback which is fired when the Add button is clicked. If no callback\nis provided then no Add button will be displayed.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "showActionBar": {
+          "name": "showActionBar",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "onCopy": {
+          "name": "onCopy",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(copied: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(copied: string) => void"
+            }
+          }
+        },
+        "sequenceTools": {
+          "name": "sequenceTools",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "(\"ProtParam\" | \"ProtScale\" | \"Compute pI/Mw\" | \"PeptideMass\" | \"PeptideCutter\")[]",
+            "name": "array",
+            "value": {
+              "raw": "\"Compute pI/Mw\" | \"PeptideCutter\" | \"PeptideMass\" | \"ProtParam\" | \"ProtScale\"",
+              "name": "enum",
+              "value": [
+                "Compute pI/Mw",
+                "PeptideCutter",
+                "PeptideMass",
+                "ProtParam",
+                "ProtScale"
+              ]
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(\"ProtParam\" | \"ProtScale\" | \"Compute pI/Mw\" | \"PeptideMass\" | \"PeptideCutter\")[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

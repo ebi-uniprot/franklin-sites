@@ -1,0 +1,66 @@
+{
+  "components": {
+    "forms": {
+      "id": "forms",
+      "name": "A",
+      "path": "./stories/Autocomplete.stories.tsx",
+      "import": "import { Autocomplete as A } from 'franklin-sites';\nimport { flattenedPaths } from '../src/mock-data/tree-data';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "forms--autocomplete": {
+          "id": "forms--autocomplete",
+          "name": "Autocomplete",
+          "snippet": "const Autocomplete = () => (\n  <A\n    data={flattenedPaths}\n    onSelect={fn()}\n    placeholder=\"Item A\"\n    filter\n    isLoading={false}\n  />\n);",
+          "template": [
+            "const Autocomplete = () => (\n  <A",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={flattenedPaths}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": "\n    onSelect={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Item A\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "filter",
+              "text": "\n    filter",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "isLoading",
+              "text": "\n    isLoading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "onSelect",
+                "placeholder",
+                "filter",
+                "isLoading"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

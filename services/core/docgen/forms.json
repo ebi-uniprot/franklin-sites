@@ -1,0 +1,421 @@
+{
+  "components": {
+    "forms": {
+      "id": "forms",
+      "path": "./stories/Autocomplete.stories.tsx",
+      "name": "A",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Autocomplete",
+        "exportName": "Autocomplete",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "autoFocus": {
+            "name": "autoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "HTMLAttributes",
+              "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/autocomplete.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "AutocompleteItemType[]",
+              "element": {
+                "name": "AutocompleteItemType"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/autocomplete.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/autocomplete.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": true,
+            "type": {
+              "name": "(selected: string | AutocompleteItemType) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/autocomplete.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/autocomplete.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(textInput: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/autocomplete.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/autocomplete.tsx"
+              }
+            ]
+          },
+          "onDropdownChange": {
+            "name": "onDropdownChange",
+            "required": false,
+            "type": {
+              "name": "(dropdownShown: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/autocomplete.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/autocomplete.tsx"
+              }
+            ]
+          },
+          "clearOnSelect": {
+            "name": "clearOnSelect",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/autocomplete.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/autocomplete.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/autocomplete.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/autocomplete.tsx"
+              }
+            ]
+          },
+          "filter": {
+            "name": "filter",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/autocomplete.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/autocomplete.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/autocomplete.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/autocomplete.tsx"
+              }
+            ]
+          },
+          "minCharsToShowDropdown": {
+            "name": "minCharsToShowDropdown",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/autocomplete.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/autocomplete.tsx"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/autocomplete.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/autocomplete.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "autoFocus": {
+          "name": "autoFocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "AutocompleteItemType[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "AutocompleteItemType"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "AutocompleteItemType[]"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(selected: string | AutocompleteItemType) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(selected: string | AutocompleteItemType) => void"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(textInput: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(textInput: string) => void"
+            }
+          }
+        },
+        "onDropdownChange": {
+          "name": "onDropdownChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(dropdownShown: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(dropdownShown: boolean) => void"
+            }
+          }
+        },
+        "clearOnSelect": {
+          "name": "clearOnSelect",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "filter": {
+          "name": "filter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "minCharsToShowDropdown": {
+          "name": "minCharsToShowDropdown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

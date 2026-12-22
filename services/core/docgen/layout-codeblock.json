@@ -1,0 +1,51 @@
+{
+  "components": {
+    "layout-codeblock": {
+      "id": "layout-codeblock",
+      "path": "./stories/CodeBlock.stories.tsx",
+      "name": "CodeBlockComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CodeBlock",
+        "exportName": "CodeBlock",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "lightMode": {
+            "name": "lightMode",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Activate light mode or defaults to dark mode",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/code-block.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/code-block.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "lightMode": {
+          "name": "lightMode",
+          "description": "Activate light mode or defaults to dark mode",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

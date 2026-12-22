@@ -1,0 +1,188 @@
+{
+  "components": {
+    "layout-hero-container": {
+      "id": "layout-hero-container",
+      "path": "./stories/HeroContainer.stories.tsx",
+      "name": "HeroContainerComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HeroContainer",
+        "exportName": "HeroContainer",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "headingContent": {
+            "name": "headingContent",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The heading of the component",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroContainerProps",
+              "fileName": "src/components/hero-container.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/hero-container.tsx"
+              }
+            ]
+          },
+          "headingLevel": {
+            "name": "headingLevel",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+              "value": [
+                {
+                  "value": "\"h1\""
+                },
+                {
+                  "value": "\"h2\""
+                },
+                {
+                  "value": "\"h3\""
+                },
+                {
+                  "value": "\"h4\""
+                },
+                {
+                  "value": "\"h5\""
+                },
+                {
+                  "value": "\"h6\""
+                }
+              ]
+            },
+            "description": "The heading level",
+            "defaultValue": {
+              "value": "'h2'"
+            },
+            "parent": {
+              "name": "HeroContainerProps",
+              "fileName": "src/components/hero-container.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/hero-container.tsx"
+              }
+            ]
+          },
+          "headingClassName": {
+            "name": "headingClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS classes to pass to the component heading",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeroContainerProps",
+              "fileName": "src/components/hero-container.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/hero-container.tsx"
+              }
+            ]
+          },
+          "noSidePadding": {
+            "name": "noSidePadding",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Remove left and right padding",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "HeroContainerProps",
+              "fileName": "src/components/hero-container.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/hero-container.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "headingContent": {
+          "name": "headingContent",
+          "description": "The heading of the component",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "headingLevel": {
+          "name": "headingLevel",
+          "description": "The heading level",
+          "type": {
+            "required": false,
+            "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+            "name": "enum",
+            "value": [
+              "h1",
+              "h2",
+              "h3",
+              "h4",
+              "h5",
+              "h6"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\""
+            },
+            "defaultValue": {
+              "summary": "'h2'"
+            }
+          }
+        },
+        "headingClassName": {
+          "name": "headingClassName",
+          "description": "CSS classes to pass to the component heading",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "noSidePadding": {
+          "name": "noSidePadding",
+          "description": "Remove left and right padding",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

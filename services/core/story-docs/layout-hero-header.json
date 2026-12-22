@@ -1,0 +1,21 @@
+{
+  "components": {
+    "layout-hero-header": {
+      "id": "layout-hero-header",
+      "name": "HH",
+      "path": "./stories/HeroHeader.stories.tsx",
+      "import": "import { HeroHeader as HH } from 'franklin-sites';\nimport { loremIpsum } from 'lorem-ipsum';",
+      "stories": {
+        "layout-hero-header--hero-header": {
+          "id": "layout-hero-header--hero-header",
+          "name": "Hero Header",
+          "snippet": "const HeroHeader = ({ title, footer }) => (\n  <HH title={title} footer={footer}>\n    <input type=\"text\" />\n  </HH>\n);",
+          "template": [
+            "const HeroHeader = ({ title, footer }) => (\n  <HH title={title} footer={footer}>\n    <input type=\"text\" />\n  </HH>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

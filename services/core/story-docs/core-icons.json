@@ -1,0 +1,21 @@
+{
+  "components": {
+    "core-icons": {
+      "id": "core-icons",
+      "name": "IconComponents",
+      "path": "./stories/Icons.stories.tsx",
+      "import": "import {\n  BasketIcon,\n  BinIcon,\n  BookIcon,\n  BookLineIcon,\n  CalendarIcon,\n  CameraIcon,\n  ChevronDownIcon,\n  ChevronUpIcon,\n  CitedIcon,\n  CitedSpeechIcon,\n  ClockIcon,\n  CloseIcon,\n  CommunityAnnotationIcon,\n  ComputerMappedIcon,\n  ConfigureIcon,\n  CopyIcon,\n  DownloadIcon,\n  EditIcon,\n  EnvelopeIcon,\n  ErrorIcon,\n  EvidenceTagIcon,\n  ExternalLinkIcon,\n  FullViewIcon,\n  HelpIcon,\n  InformationIcon,\n  ListIcon,\n  LocationPinIcon,\n  NonReferenceProteomeIcon,\n  ObsoleteIcon,\n  ProteinIcon,\n  ProtVistaIcon,\n  PublicationIcon,\n  RedundantProteomeIcon,\n  ReferenceProteomeIcon,\n  RefreshIcon,\n  ReSubmitIcon,\n  SearchIcon,\n  ShareNodesIcon,\n  SpinnerIcon,\n  StatisticsIcon,\n  SuccessIcon,\n  SwissProtIcon,\n  TableIcon,\n  TagIcon,\n  ToolboxIcon,\n  TremblIcon,\n  UniParcIcon,\n  WarningIcon,\n  WarningTriangleIcon,\n  WorldIcon,\n  ZoomIn,\n  ZoomOut,\n  ZoomToSequence,\n} from 'franklin-sites';",
+      "stories": {
+        "core-icons--icon": {
+          "id": "core-icons--icon",
+          "name": "Icon",
+          "snippet": "const Icon = ({ color }) => <IconComponents color={color} />;",
+          "template": [
+            "const Icon = ({ color }) => <IconComponents color={color} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

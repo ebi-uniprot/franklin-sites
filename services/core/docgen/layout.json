@@ -1,0 +1,200 @@
+{
+  "components": {
+    "layout": {
+      "id": "layout",
+      "path": "./stories/AccordionSearch.stories.tsx",
+      "name": "AccordionSearchComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AccordionSearch",
+        "exportName": "AccordionSearch",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "accordionData": {
+            "name": "accordionData",
+            "required": true,
+            "type": {
+              "name": "AccordionItem[]",
+              "element": {
+                "name": "AccordionItem"
+              }
+            },
+            "description": "An array of objects each of which is used to populate an accordion.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccordionSearchProps",
+              "fileName": "src/components/accordion-search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/accordion-search.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "String used to fill in the search input when empty",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "AccordionSearchProps",
+              "fileName": "src/components/accordion-search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/accordion-search.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": true,
+            "type": {
+              "name": "(itemId: string) => unknown"
+            },
+            "description": "Callback that is fired when an accordion's item is selected",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccordionSearchProps",
+              "fileName": "src/components/accordion-search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/accordion-search.tsx"
+              }
+            ]
+          },
+          "selected": {
+            "name": "selected",
+            "required": true,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Array of the selected items' IDs",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccordionSearchProps",
+              "fileName": "src/components/accordion-search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/accordion-search.tsx"
+              }
+            ]
+          },
+          "columns": {
+            "name": "columns",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "A boolean indicating whether the component should span multiple\ncolumns: 2 columns for medium to 3 columns for large+ screens.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AccordionSearchProps",
+              "fileName": "src/components/accordion-search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/accordion-search.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "accordionData": {
+          "name": "accordionData",
+          "description": "An array of objects each of which is used to populate an accordion.",
+          "type": {
+            "required": true,
+            "raw": "AccordionItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "AccordionItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "AccordionItem[]"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "String used to fill in the search input when empty",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "Callback that is fired when an accordion's item is selected",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(itemId: string) => unknown"
+          },
+          "table": {
+            "type": {
+              "summary": "(itemId: string) => unknown"
+            }
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "Array of the selected items' IDs",
+          "type": {
+            "required": true,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "columns": {
+          "name": "columns",
+          "description": "A boolean indicating whether the component should span multiple\ncolumns: 2 columns for medium to 3 columns for large+ screens.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

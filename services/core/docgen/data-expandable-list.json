@@ -1,0 +1,263 @@
+{
+  "components": {
+    "data-expandable-list": {
+      "id": "data-expandable-list",
+      "path": "./stories/ExpandableList.stories.tsx",
+      "name": "ExpandableListComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ExpandableList",
+        "exportName": "ExpandableList",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Children as an array of react elements, items of the list",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpandableListProps",
+              "fileName": "src/components/expandable-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/expandable-list.tsx"
+              },
+              {
+                "name": "DOMAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "numberCollapsedItems": {
+            "name": "numberCollapsedItems",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Threshold from which to start hiding items of the list",
+            "defaultValue": {
+              "value": "5"
+            },
+            "parent": {
+              "name": "ExpandableListProps",
+              "fileName": "src/components/expandable-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/expandable-list.tsx"
+              }
+            ]
+          },
+          "descriptionString": {
+            "name": "descriptionString",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Description of the items to put in text of the open/close button",
+            "defaultValue": {
+              "value": "'items'"
+            },
+            "parent": {
+              "name": "ExpandableListProps",
+              "fileName": "src/components/expandable-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/expandable-list.tsx"
+              }
+            ]
+          },
+          "showBullets": {
+            "name": "showBullets",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Wether to show or hide the visual bullet points",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpandableListProps",
+              "fileName": "src/components/expandable-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/expandable-list.tsx"
+              }
+            ]
+          },
+          "extraActions": {
+            "name": "extraActions",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Extra element to place alongside the open/close button",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpandableListProps",
+              "fileName": "src/components/expandable-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/expandable-list.tsx"
+              }
+            ]
+          },
+          "displayNumberOfHiddenItems": {
+            "name": "displayNumberOfHiddenItems",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Wether to display or not the number of hidden elements",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpandableListProps",
+              "fileName": "src/components/expandable-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/expandable-list.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Classnames to be added to the list container",
+            "defaultValue": null,
+            "parent": {
+              "name": "ExpandableListProps",
+              "fileName": "src/components/expandable-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/expandable-list.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Children as an array of react elements, items of the list",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "numberCollapsedItems": {
+          "name": "numberCollapsedItems",
+          "description": "Threshold from which to start hiding items of the list",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "5"
+            }
+          }
+        },
+        "descriptionString": {
+          "name": "descriptionString",
+          "description": "Description of the items to put in text of the open/close button",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'items'"
+            }
+          }
+        },
+        "showBullets": {
+          "name": "showBullets",
+          "description": "Wether to show or hide the visual bullet points",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "extraActions": {
+          "name": "extraActions",
+          "description": "Extra element to place alongside the open/close button",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "displayNumberOfHiddenItems": {
+          "name": "displayNumberOfHiddenItems",
+          "description": "Wether to display or not the number of hidden elements",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Classnames to be added to the list container",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "components": {
+    "forms-dropdown": {
+      "id": "forms-dropdown",
+      "name": "ControlledDropdownComponent",
+      "path": "./stories/DropdownControlled.stories.tsx",
+      "stories": {
+        "forms-dropdown--dropdown": {
+          "id": "forms-dropdown--dropdown",
+          "name": "Dropdown",
+          "snippet": "import { Button, Dropdown as DropdownComponent } from 'franklin-sites';\nimport { Fragment } from 'react';\nimport { fn } from 'storybook/test';\n\nconst Dropdown = ({ onClick }) => (\n  <div>\n    <p>Uncontrolled/automatic dropdowns</p>\n    {variants.map((variant) => (\n      <Fragment key={variant}>\n        <DropdownComponent\n          visibleElement={(onClick) => (\n            <Button variant={variant} onClick={onClick}>\n              Download\n            </Button>\n          )}\n        >\n          {(closeDropdown) => (\n            <div>\n              <p>Download content from:</p>\n              <ul className=\"no-bullet\">\n                <li>\n                  <a href=\"//www.uniprot.org\">UniProt</a>\n                </li>\n                <li>\n                  <a href=\"//www.ensembl.org\">Ensembl</a>\n                </li>\n                <li>\n                  <Button\n                    variant=\"tertiary\"\n                    onClick={(e) => {\n                      // eslint-disable-next-line @typescript-eslint/ban-ts-comment\n                      // @ts-expect-error\n                      onClick?.(e);\n                      closeDropdown();\n                    }}\n                  >\n                    Some button\n                  </Button>\n                </li>\n              </ul>\n            </div>\n          )}\n        </DropdownComponent>\n      </Fragment>\n    ))}\n  </div>\n);",
+          "template": [
+            "import { Button, Dropdown as DropdownComponent } from 'franklin-sites';\nimport { Fragment } from 'react';\nimport { fn } from 'storybook/test';\n\nconst Dropdown = ({ onClick }) => (\n  <div>\n    <p>Uncontrolled/automatic dropdowns</p>\n    {variants.map((variant) => (\n      <Fragment key={variant}>\n        <DropdownComponent\n          visibleElement={(onClick) => (\n            <Button variant={variant} onClick={onClick}>\n              Download\n            </Button>\n          )}\n        >\n          {(closeDropdown) => (\n            <div>\n              <p>Download content from:</p>\n              <ul className=\"no-bullet\">\n                <li>\n                  <a href=\"//www.uniprot.org\">UniProt</a>\n                </li>\n                <li>\n                  <a href=\"//www.ensembl.org\">Ensembl</a>\n                </li>\n                <li>\n                  <Button\n                    variant=\"tertiary\"\n                    onClick={(e) => {\n                      // eslint-disable-next-line @typescript-eslint/ban-ts-comment\n                      // @ts-expect-error\n                      onClick?.(e);\n                      closeDropdown();\n                    }}\n                  >\n                    Some button\n                  </Button>\n                </li>\n              </ul>\n            </div>\n          )}\n        </DropdownComponent>\n      </Fragment>\n    ))}\n  </div>\n);"
+          ]
+        },
+        "forms-dropdown--controlled-dropdown": {
+          "id": "forms-dropdown--controlled-dropdown",
+          "name": "Controlled Dropdown",
+          "snippet": "import { Button, ControlledDropdown as ControlledDropdownComponent } from 'franklin-sites';\nimport { Fragment } from 'react';\n\nconst ControlledDropdown = ({ expanded }) => (\n  <div>\n    <p>Controlled dropdowns (trigger through storybook controls)</p>\n    {variants.map((variant) => (\n      <Fragment key={variant}>\n        <ControlledDropdownComponent\n          visibleElement={<Button variant={variant}>Download</Button>}\n          expanded={expanded}\n        >\n          <div>\n            <p>Download content from:</p>\n            <ul className=\"no-bullet\">\n              <li>\n                <a href=\"//www.uniprot.org\">UniProt</a>\n              </li>\n              <li>\n                <a href=\"//www.ensembl.org\">Ensembl</a>\n              </li>\n              <li>\n                <Button variant=\"tertiary\">Some button</Button>\n              </li>\n            </ul>\n          </div>\n        </ControlledDropdownComponent>{' '}\n      </Fragment>\n    ))}\n  </div>\n);",
+          "template": [
+            "import { Button, ControlledDropdown as ControlledDropdownComponent } from 'franklin-sites';\nimport { Fragment } from 'react';\n\nconst ControlledDropdown = ({ expanded }) => (\n  <div>\n    <p>Controlled dropdowns (trigger through storybook controls)</p>\n    {variants.map((variant) => (\n      <Fragment key={variant}>\n        <ControlledDropdownComponent\n          visibleElement={<Button variant={variant}>Download</Button>}\n          expanded={expanded}\n        >\n          <div>\n            <p>Download content from:</p>\n            <ul className=\"no-bullet\">\n              <li>\n                <a href=\"//www.uniprot.org\">UniProt</a>\n              </li>\n              <li>\n                <a href=\"//www.ensembl.org\">Ensembl</a>\n              </li>\n              <li>\n                <Button variant=\"tertiary\">Some button</Button>\n              </li>\n            </ul>\n          </div>\n        </ControlledDropdownComponent>{' '}\n      </Fragment>\n    ))}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

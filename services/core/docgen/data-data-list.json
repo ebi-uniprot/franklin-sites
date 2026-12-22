@@ -1,0 +1,195 @@
+{
+  "components": {
+    "data-data-list": {
+      "id": "data-data-list",
+      "path": "./stories/DataList.stories.tsx",
+      "name": "DataListComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DataList",
+        "exportName": "DataList",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "(BasicDatum & DataType)[]",
+              "element": {
+                "name": "BasicDatum & DataType"
+              }
+            },
+            "description": "The data to be displayed",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/data-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-list.tsx"
+              }
+            ]
+          },
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Flag saying that data is loading, so we might be showing stale data",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/data-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-list.tsx"
+              }
+            ]
+          },
+          "getIdKey": {
+            "name": "getIdKey",
+            "required": true,
+            "type": {
+              "name": "(datum: BasicDatum & DataType, index: number, data: (BasicDatum & DataType)[]) => string"
+            },
+            "description": "A function that returns a unique ID for each of the data objects.\nSame function signature as a map function.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/data-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-list.tsx"
+              }
+            ]
+          },
+          "onSelectionChange": {
+            "name": "onSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(event: MouseEvent | KeyboardEvent) => void"
+            },
+            "description": "A callback that is called whenever a user selects or unselects a row.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/data-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-list.tsx"
+              }
+            ]
+          },
+          "dataRenderer": {
+            "name": "dataRenderer",
+            "required": true,
+            "type": {
+              "name": "(datum: BasicDatum & DataType) => ReactNode"
+            },
+            "description": "A renderer function for each item of the list.\nMake sure that it doesn't change unecessarily by wrapping it in useCallback",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/data-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-list.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "The data to be displayed",
+          "type": {
+            "required": true,
+            "raw": "(BasicDatum & DataType)[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BasicDatum & DataType"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(BasicDatum & DataType)[]"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "Flag saying that data is loading, so we might be showing stale data",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "getIdKey": {
+          "name": "getIdKey",
+          "description": "A function that returns a unique ID for each of the data objects.\nSame function signature as a map function.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(datum: BasicDatum & DataType, index: number, data: (BasicDatum & DataType)[]) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(datum: BasicDatum & DataType, index: number, data: (BasicDatum & DataType)[]) => string"
+            }
+          }
+        },
+        "onSelectionChange": {
+          "name": "onSelectionChange",
+          "description": "A callback that is called whenever a user selects or unselects a row.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: MouseEvent | KeyboardEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: MouseEvent | KeyboardEvent) => void"
+            }
+          }
+        },
+        "dataRenderer": {
+          "name": "dataRenderer",
+          "description": "A renderer function for each item of the list.\nMake sure that it doesn't change unecessarily by wrapping it in useCallback",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(datum: BasicDatum & DataType) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(datum: BasicDatum & DataType) => ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

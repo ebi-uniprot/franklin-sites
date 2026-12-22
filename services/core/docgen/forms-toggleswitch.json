@@ -1,0 +1,370 @@
+{
+  "components": {
+    "forms-toggleswitch": {
+      "id": "forms-toggleswitch",
+      "path": "./stories/ToggleSwitch.stories.tsx",
+      "name": "ToggleSwitch",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ToggleSwitch",
+        "exportName": "default",
+        "filePath": "src/components/toggle-switch.tsx",
+        "props": {
+          "header": {
+            "name": "header",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/toggle-switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/toggle-switch.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon rendered in a circular badge to the left of the header. Optional —\nomit for a text-only toggle.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/toggle-switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/toggle-switch.tsx"
+              }
+            ]
+          },
+          "checked": {
+            "name": "checked",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/toggle-switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/toggle-switch.tsx"
+              }
+            ]
+          },
+          "isLoading": {
+            "name": "isLoading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/toggle-switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/toggle-switch.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(checked: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/toggle-switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/toggle-switch.tsx"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'Toggle'"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/toggle-switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/toggle-switch.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/toggle-switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/toggle-switch.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "compact": {
+            "name": "compact",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Compact variant: shrinks the knob and label proportionally so the toggle\nfits in cramped contexts (sticky toolbars, dense forms).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/toggle-switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/toggle-switch.tsx"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Stretch the toggle to fill its container's available width. Defaults to\n`false` so the toggle hugs its content — the more predictable behaviour\nfor buttons. Set to `true` for full-bleed layouts (eg. settings panels).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/toggle-switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/toggle-switch.tsx"
+              }
+            ]
+          },
+          "stableWidthLabel": {
+            "name": "stableWidthLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Invisible decoy used to peg the toggle's intrinsic width to a stable\nstring. Useful when `header` swaps between values of different widths\n(eg. \"AI Annotations\" ↔ \"Loading…\") and you want to avoid layout reflow\nduring the swap. Pass the longest string the consumer expects to swap to.\n\nHas no effect when combined with `fullWidth` — there the parent's width\ndominates and the decoy can't shrink-wrap anything.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/toggle-switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/toggle-switch.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "header": {
+          "name": "header",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Icon rendered in a circular badge to the left of the header. Optional —\nomit for a text-only toggle.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "checked": {
+          "name": "checked",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isLoading": {
+          "name": "isLoading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(checked: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(checked: boolean) => void"
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Toggle'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "compact": {
+          "name": "compact",
+          "description": "Compact variant: shrinks the knob and label proportionally so the toggle\nfits in cramped contexts (sticky toolbars, dense forms).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "Stretch the toggle to fill its container's available width. Defaults to\n`false` so the toggle hugs its content — the more predictable behaviour\nfor buttons. Set to `true` for full-bleed layouts (eg. settings panels).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "stableWidthLabel": {
+          "name": "stableWidthLabel",
+          "description": "Invisible decoy used to peg the toggle's intrinsic width to a stable\nstring. Useful when `header` swaps between values of different widths\n(eg. \"AI Annotations\" ↔ \"Loading…\") and you want to avoid layout reflow\nduring the swap. Pass the longest string the consumer expects to swap to.\n\nHas no effect when combined with `fullWidth` — there the parent's width\ndominates and the decoy can't shrink-wrap anything.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

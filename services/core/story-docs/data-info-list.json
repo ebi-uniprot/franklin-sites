@@ -1,0 +1,61 @@
+{
+  "components": {
+    "data-info-list": {
+      "id": "data-info-list",
+      "name": "InfoList",
+      "path": "./stories/InfoList.stories.tsx",
+      "import": "import { InfoList as InfoListComponent, SwissProtIcon } from 'franklin-sites';",
+      "stories": {
+        "data-info-list--info-list": {
+          "id": "data-info-list--info-list",
+          "name": "Simple data",
+          "snippet": "const InfoList = () => <InfoListComponent infoData={data} />;",
+          "template": [
+            "const InfoList = () => <InfoListComponent infoData={data} />;"
+          ]
+        },
+        "data-info-list--highlight-first-item": {
+          "id": "data-info-list--highlight-first-item",
+          "name": "Highlight First Item",
+          "snippet": "const HighlightFirstItem = () => (\n  <InfoListComponent infoData={data} highlightFirstItem />\n);",
+          "template": [
+            "const HighlightFirstItem = () => (\n  <InfoListComponent infoData={data} highlightFirstItem />\n);"
+          ]
+        },
+        "data-info-list--compact": {
+          "id": "data-info-list--compact",
+          "name": "Compact",
+          "snippet": "const Compact = () => <InfoListComponent infoData={data} isCompact />;",
+          "template": [
+            "const Compact = () => <InfoListComponent infoData={data} isCompact />;"
+          ]
+        },
+        "data-info-list--no-titles": {
+          "id": "data-info-list--no-titles",
+          "name": "No Titles",
+          "snippet": "const NoTitles = () => <InfoListComponent infoData={data} noTitles />;",
+          "template": [
+            "const NoTitles = () => <InfoListComponent infoData={data} noTitles />;"
+          ]
+        },
+        "data-info-list--columns": {
+          "id": "data-info-list--columns",
+          "name": "Columns",
+          "snippet": "const Columns = () => <InfoListComponent infoData={data} columns />;",
+          "template": [
+            "const Columns = () => <InfoListComponent infoData={data} columns />;"
+          ]
+        },
+        "data-info-list--columns-compact": {
+          "id": "data-info-list--columns-compact",
+          "name": "Columns Compact",
+          "snippet": "const ColumnsCompact = () => (\n  <InfoListComponent infoData={data} columns isCompact />\n);",
+          "template": [
+            "const ColumnsCompact = () => (\n  <InfoListComponent infoData={data} columns isCompact />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

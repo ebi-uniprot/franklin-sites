@@ -1,0 +1,53 @@
+{
+  "components": {
+    "biocomponents-sequence": {
+      "id": "biocomponents-sequence",
+      "name": "SequenceComponent",
+      "path": "./stories/Sequence.stories.tsx",
+      "import": "import {\n  Button,\n  Sequence as SequenceComponent,\n  SequenceTools as SequenceToolsComponent,\n} from 'franklin-sites';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "biocomponents-sequence--sequence": {
+          "id": "biocomponents-sequence--sequence",
+          "name": "Sequence",
+          "snippet": "const Sequence = ({ onBlastClick, onCopy }) => (\n  <SequenceComponent\n    sequence={sequenceData}\n    accession=\"P05067\"\n    downloadUrl=\"https://wwwdev.ebi.ac.uk/uniprot/api/uniprotkb/accession/P05067.fasta\"\n    onBlastClick={onBlastClick}\n    onCopy={onCopy}\n    addToBasketButton={\n      <Button variant=\"tertiary\" onClick={fn()}>\n        Add To Basket\n      </Button>\n    }\n  />\n);",
+          "template": [
+            "const Sequence = ({ onBlastClick, onCopy }) => (\n  <SequenceComponent\n    sequence={sequenceData}\n    accession=\"P05067\"\n    downloadUrl=\"https://wwwdev.ebi.ac.uk/uniprot/api/uniprotkb/accession/P05067.fasta\"\n    onBlastClick={onBlastClick}\n    onCopy={onCopy}\n    addToBasketButton={\n      <Button variant=\"tertiary\" onClick={fn()}>\n        Add To Basket\n      </Button>\n    }\n  />\n);"
+          ]
+        },
+        "biocomponents-sequence--sequence-without-action-bar": {
+          "id": "biocomponents-sequence--sequence-without-action-bar",
+          "name": "Sequence Without Action Bar",
+          "snippet": "const SequenceWithoutActionBar = () => (\n  <SequenceComponent sequence={sequenceData} showActionBar={false} />\n);",
+          "template": [
+            "const SequenceWithoutActionBar = () => (\n  <SequenceComponent sequence={sequenceData} showActionBar={false} />\n);"
+          ]
+        },
+        "biocomponents-sequence--sequence-collapsable-with-info-data": {
+          "id": "biocomponents-sequence--sequence-collapsable-with-info-data",
+          "name": "Sequence Collapsable With Info Data",
+          "snippet": "const SequenceCollapsableWithInfoData = () => {\n  const data = [\n    {\n      title: 'Item 1',\n      content: <div>Some content</div>,\n    },\n    {\n      title: 'Another item',\n      content: <div>Some more content</div>,\n    },\n  ];\n  return (\n    <SequenceComponent\n      sequence={sequenceData}\n      infoData={data}\n      isCollapsible\n    />\n  );\n};",
+          "template": [
+            "const SequenceCollapsableWithInfoData = () => {\n  const data = [\n    {\n      title: 'Item 1',\n      content: <div>Some content</div>,\n    },\n    {\n      title: 'Another item',\n      content: <div>Some more content</div>,\n    },\n  ];\n  return (\n    <SequenceComponent\n      sequence={sequenceData}\n      infoData={data}\n      isCollapsible\n    />\n  );\n};"
+          ]
+        },
+        "biocomponents-sequence--sequence-async-load": {
+          "id": "biocomponents-sequence--sequence-async-load",
+          "name": "Sequence Async Load",
+          "snippet": "const SequenceAsyncLoad = () => {\n  const [sequence, setSequence] = useState<string>('');\n  const [isLoading, setIsLoading] = useState(false);\n\n  const onShowSequence = async () => {\n    setIsLoading(true);\n    await sleep(2000);\n    setSequence(sequenceData);\n    setIsLoading(false);\n  };\n\n  return (\n    <SequenceComponent\n      sequence={sequence}\n      isLoading={isLoading}\n      onShowSequence={onShowSequence}\n    />\n  );\n};",
+          "template": [
+            "const SequenceAsyncLoad = () => {\n  const [sequence, setSequence] = useState<string>('');\n  const [isLoading, setIsLoading] = useState(false);\n\n  const onShowSequence = async () => {\n    setIsLoading(true);\n    await sleep(2000);\n    setSequence(sequenceData);\n    setIsLoading(false);\n  };\n\n  return (\n    <SequenceComponent\n      sequence={sequence}\n      isLoading={isLoading}\n      onShowSequence={onShowSequence}\n    />\n  );\n};"
+          ]
+        },
+        "biocomponents-sequence--sequence-tools": {
+          "id": "biocomponents-sequence--sequence-tools",
+          "name": "Sequence Tools",
+          "snippet": "const SequenceTools = ({ onBlastClick }) => (\n  <SequenceToolsComponent accession=\"P05067\" onBlastClick={onBlastClick} />\n);",
+          "template": [
+            "const SequenceTools = ({ onBlastClick }) => (\n  <SequenceToolsComponent accession=\"P05067\" onBlastClick={onBlastClick} />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,262 @@
+{
+  "components": {
+    "layout-sliding-panel": {
+      "id": "layout-sliding-panel",
+      "path": "./stories/SlidingPanelsWithArrow.stories.tsx",
+      "name": "SlidingPanelComponent as SlidingPanelLR",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SlidingPanel",
+        "exportName": "SlidingPanel",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "(reason: \"outside\" | \"navigation\" | \"x-button\" | \"escape\") => void"
+            },
+            "description": "What happens when close is triggered. Responsability of the user of the compoent",
+            "defaultValue": null,
+            "parent": {
+              "name": "SlidingPanelProps",
+              "fileName": "src/components/sliding-panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sliding-panel.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"medium\" | \"large\" | \"full-screen\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"large\""
+                },
+                {
+                  "value": "\"full-screen\""
+                }
+              ]
+            },
+            "description": "Size of the panel once opened",
+            "defaultValue": {
+              "value": "'medium'"
+            },
+            "parent": {
+              "name": "SlidingPanelProps",
+              "fileName": "src/components/sliding-panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sliding-panel.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Title of the panel",
+            "defaultValue": null,
+            "parent": {
+              "name": "SlidingPanelProps",
+              "fileName": "src/components/sliding-panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sliding-panel.tsx"
+              }
+            ]
+          },
+          "pathname": {
+            "name": "pathname",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Pathname of current location. When this changes the panel is closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SlidingPanelProps",
+              "fileName": "src/components/sliding-panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sliding-panel.tsx"
+              }
+            ]
+          },
+          "position": {
+            "name": "position",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"right\" | \"bottom\" | \"top\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"top\""
+                }
+              ]
+            },
+            "description": "Where the sliding panel should appear",
+            "defaultValue": null,
+            "parent": {
+              "name": "LRBelowHeader",
+              "fileName": "src/components/sliding-panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sliding-panel.tsx"
+              }
+            ]
+          },
+          "arrowX": {
+            "name": "arrowX",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Horizontal position of the arrow if the panel appears below the page header.\nAlso works as a flag to display the arrow and display below the header",
+            "defaultValue": null,
+            "parent": {
+              "name": "LRBelowHeader",
+              "fileName": "src/components/sliding-panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sliding-panel.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "onClose": {
+          "name": "onClose",
+          "description": "What happens when close is triggered. Responsability of the user of the compoent",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(reason: \"outside\" | \"navigation\" | \"x-button\" | \"escape\") => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(reason: \"outside\" | \"navigation\" | \"x-button\" | \"escape\") => void"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size of the panel once opened",
+          "type": {
+            "required": false,
+            "raw": "\"small\" | \"medium\" | \"large\" | \"full-screen\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "medium",
+              "large",
+              "full-screen"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"medium\" | \"large\" | \"full-screen\""
+            },
+            "defaultValue": {
+              "summary": "'medium'"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Title of the panel",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "pathname": {
+          "name": "pathname",
+          "description": "Pathname of current location. When this changes the panel is closed.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "position": {
+          "name": "position",
+          "description": "Where the sliding panel should appear",
+          "type": {
+            "required": true,
+            "raw": "\"left\" | \"right\" | \"bottom\" | \"top\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "right",
+              "bottom",
+              "top"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"right\" | \"bottom\" | \"top\""
+            }
+          }
+        },
+        "arrowX": {
+          "name": "arrowX",
+          "description": "Horizontal position of the arrow if the panel appears below the page header.\nAlso works as a flag to display the arrow and display below the header",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

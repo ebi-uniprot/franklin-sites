@@ -1,0 +1,276 @@
+{
+  "components": {
+    "forms-sequence-submission": {
+      "id": "forms-sequence-submission",
+      "path": "./stories/SequenceSubmission.stories.tsx",
+      "name": "SequenceSubmissionComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SequenceSubmission",
+        "exportName": "SequenceSubmission",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The value, if needed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/sequence-submission.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence-submission.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The default value, if needed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/sequence-submission.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence-submission.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(processed: SequenceObject[]) => void"
+            },
+            "description": "Triggers when the value is changed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/sequence-submission.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence-submission.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Display text when the textarea is empty.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/sequence-submission.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence-submission.tsx"
+              }
+            ]
+          },
+          "minimumLength": {
+            "name": "minimumLength",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Minimum acceptable length for a sequence",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/sequence-submission.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence-submission.tsx"
+              }
+            ]
+          },
+          "minimumSequences": {
+            "name": "minimumSequences",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Minimum acceptable number of sequences",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/sequence-submission.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence-submission.tsx"
+              }
+            ]
+          },
+          "maximumSequences": {
+            "name": "maximumSequences",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Maximum acceptable number of sequences",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/sequence-submission.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence-submission.tsx"
+              }
+            ]
+          },
+          "noDuplicateID": {
+            "name": "noDuplicateID",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Error if the same ID is used twice",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/sequence-submission.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/sequence-submission.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "The value, if needed.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "The default value, if needed.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Triggers when the value is changed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(processed: SequenceObject[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(processed: SequenceObject[]) => void"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "Display text when the textarea is empty.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "minimumLength": {
+          "name": "minimumLength",
+          "description": "Minimum acceptable length for a sequence",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "minimumSequences": {
+          "name": "minimumSequences",
+          "description": "Minimum acceptable number of sequences",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "maximumSequences": {
+          "name": "maximumSequences",
+          "description": "Maximum acceptable number of sequences",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "noDuplicateID": {
+          "name": "noDuplicateID",
+          "description": "Error if the same ID is used twice",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

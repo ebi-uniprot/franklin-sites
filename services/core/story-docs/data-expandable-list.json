@@ -1,0 +1,29 @@
+{
+  "components": {
+    "data-expandable-list": {
+      "id": "data-expandable-list",
+      "name": "ExpandableListComponent",
+      "path": "./stories/ExpandableList.stories.tsx",
+      "import": "import { ExpandableList as ExpandableListComponent } from 'franklin-sites';",
+      "stories": {
+        "data-expandable-list--expandable-list": {
+          "id": "data-expandable-list--expandable-list",
+          "name": "Expandable List",
+          "snippet": "const ExpandableList = ({\n  numberCollapsedItems,\n  descriptionString,\n  displayNumberOfHiddenItems,\n}) => (\n  <ExpandableListComponent\n    numberCollapsedItems={numberCollapsedItems}\n    descriptionString={descriptionString}\n    displayNumberOfHiddenItems={displayNumberOfHiddenItems}\n  >\n    {getLipsumObjectArray({\n      numberElements: 10,\n      keys: ['content'],\n      type: 'words',\n    }).map(({ content }, index) => (\n      <span key={index}>{content}</span>\n    ))}\n  </ExpandableListComponent>\n);",
+          "template": [
+            "const ExpandableList = ({\n  numberCollapsedItems,\n  descriptionString,\n  displayNumberOfHiddenItems,\n}) => (\n  <ExpandableListComponent\n    numberCollapsedItems={numberCollapsedItems}\n    descriptionString={descriptionString}\n    displayNumberOfHiddenItems={displayNumberOfHiddenItems}\n  >\n    {getLipsumObjectArray({\n      numberElements: 10,\n      keys: ['content'],\n      type: 'words',\n    }).map(({ content }, index) => (\n      <span key={index}>{content}</span>\n    ))}\n  </ExpandableListComponent>\n);"
+          ]
+        },
+        "data-expandable-list--expandable-list-with-extra-action": {
+          "id": "data-expandable-list--expandable-list-with-extra-action",
+          "name": "Expandable List With Extra Action",
+          "snippet": "const ExpandableListWithExtraAction = ({\n  numberCollapsedItems,\n  descriptionString,\n  displayNumberOfHiddenItems,\n}) => (\n  <ExpandableListComponent\n    numberCollapsedItems={numberCollapsedItems}\n    descriptionString={descriptionString}\n    displayNumberOfHiddenItems={displayNumberOfHiddenItems}\n    extraActions={\n      // eslint-disable-next-line jsx-a11y/anchor-is-valid\n      <a className=\"button tertiary expandable-list__action\">some link</a>\n    }\n  >\n    {getLipsumObjectArray({\n      numberElements: 10,\n      keys: ['content'],\n      type: 'words',\n    }).map(({ content }, index) => (\n      <span key={index}>{content}</span>\n    ))}\n  </ExpandableListComponent>\n);",
+          "template": [
+            "const ExpandableListWithExtraAction = ({\n  numberCollapsedItems,\n  descriptionString,\n  displayNumberOfHiddenItems,\n}) => (\n  <ExpandableListComponent\n    numberCollapsedItems={numberCollapsedItems}\n    descriptionString={descriptionString}\n    displayNumberOfHiddenItems={displayNumberOfHiddenItems}\n    extraActions={\n      // eslint-disable-next-line jsx-a11y/anchor-is-valid\n      <a className=\"button tertiary expandable-list__action\">some link</a>\n    }\n  >\n    {getLipsumObjectArray({\n      numberElements: 10,\n      keys: ['content'],\n      type: 'words',\n    }).map(({ content }, index) => (\n      <span key={index}>{content}</span>\n    ))}\n  </ExpandableListComponent>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

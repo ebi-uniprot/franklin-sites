@@ -1,0 +1,74 @@
+{
+  "components": {
+    "layout": {
+      "id": "layout",
+      "name": "AccordionSearchComponent",
+      "path": "./stories/AccordionSearch.stories.tsx",
+      "stories": {
+        "layout--accordion": {
+          "id": "layout--accordion",
+          "name": "Accordion",
+          "snippet": "import { Accordion as AccordionComponent } from 'franklin-sites';\nimport { loremIpsum } from 'lorem-ipsum';\n\nconst Accordion = () => (\n  <AccordionComponent\n    accordionTitle=\"Title\"\n    count={0}\n    alwaysOpen={false}\n    initialOpen={false}\n  >\n    {loremIpsum({ count: 25, units: 'words' })}\n  </AccordionComponent>\n);",
+          "template": [
+            "import { Accordion as AccordionComponent } from 'franklin-sites';\nimport { loremIpsum } from 'lorem-ipsum';\n\nconst Accordion = () => (\n  <AccordionComponent",
+            {
+              "kind": "attr",
+              "arg": "accordionTitle",
+              "text": "\n    accordionTitle=\"Title\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "count",
+              "text": "\n    count={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alwaysOpen",
+              "text": "\n    alwaysOpen={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialOpen",
+              "text": "\n    initialOpen={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "accordionTitle",
+                "count",
+                "alwaysOpen",
+                "initialOpen",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {loremIpsum({ count: 25, units: 'words' })}",
+              "space": "\n    "
+            },
+            "\n  </AccordionComponent>\n);"
+          ]
+        },
+        "layout--accordion-search": {
+          "id": "layout--accordion-search",
+          "name": "Accordion Search",
+          "snippet": "import { AccordionSearch as AccordionSearchComponent } from 'franklin-sites';\nimport accordionData from '../src/components/__mocks__/accordionData';\n\nconst AccordionSearch = () => {\n  const [selected, setSelected] = useState<string[]>([]);\n\n  return (\n    <AccordionSearchComponent\n      placeholder=\"Filter\"\n      accordionData={accordionData}\n      selected={selected}\n      onSelect={(itemId) => {\n        setSelected((selected) => {\n          const index = selected.indexOf(itemId);\n          return index === -1\n            ? [...selected, itemId]\n            : [...selected.slice(0, index), ...selected.slice(index + 1)];\n        });\n      }}\n    />\n  );\n};",
+          "template": [
+            "import { AccordionSearch as AccordionSearchComponent } from 'franklin-sites';\nimport accordionData from '../src/components/__mocks__/accordionData';\n\nconst AccordionSearch = () => {\n  const [selected, setSelected] = useState<string[]>([]);\n\n  return (\n    <AccordionSearchComponent\n      placeholder=\"Filter\"\n      accordionData={accordionData}\n      selected={selected}\n      onSelect={(itemId) => {\n        setSelected((selected) => {\n          const index = selected.indexOf(itemId);\n          return index === -1\n            ? [...selected, itemId]\n            : [...selected.slice(0, index), ...selected.slice(index + 1)];\n        });\n      }}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

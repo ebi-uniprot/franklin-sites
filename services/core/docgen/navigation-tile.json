@@ -1,0 +1,356 @@
+{
+  "components": {
+    "navigation-tile": {
+      "id": "navigation-tile",
+      "path": "./stories/Tile.stories.tsx",
+      "name": "TileComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tile",
+        "exportName": "Tile",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string | (ReactElement<unknown, string | JSXElementConstructor<any>> & string) | (Iterable<ReactNode> & string) | (ReactPortal & string) | (Promise<...> & string) | undefined"
+            },
+            "description": "The tile title",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/tile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tile.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "headingLevel": {
+            "name": "headingLevel",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\"",
+              "value": [
+                {
+                  "value": "\"h1\""
+                },
+                {
+                  "value": "\"h2\""
+                },
+                {
+                  "value": "\"h3\""
+                },
+                {
+                  "value": "\"h4\""
+                },
+                {
+                  "value": "\"h5\""
+                }
+              ]
+            },
+            "description": "The tile title heading level",
+            "defaultValue": {
+              "value": "'h2'"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/tile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tile.tsx"
+              }
+            ]
+          },
+          "subtitle": {
+            "name": "subtitle",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The tile subtitle",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/tile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tile.tsx"
+              }
+            ]
+          },
+          "backgroundColor": {
+            "name": "backgroundColor",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The background color",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/tile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tile.tsx"
+              }
+            ]
+          },
+          "backgroundImage": {
+            "name": "backgroundImage",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The background image",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/tile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tile.tsx"
+              }
+            ]
+          },
+          "gradient": {
+            "name": "gradient",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether to create a gradient based on the backgroung color or not",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/tile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tile.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The width Tile square (css value). By default it will use the\nwidth of the provided container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/tile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tile.tsx"
+              }
+            ]
+          },
+          "descriptionSlideUp": {
+            "name": "descriptionSlideUp",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether to slide up the description when the mouse is over the tile.\nCan be useful if the description text is long.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/tile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tile.tsx"
+              }
+            ]
+          },
+          "link": {
+            "name": "link",
+            "required": false,
+            "type": {
+              "name": "ReactElement<{ [key: string]: unknown; }, string | JSXElementConstructor<any>>"
+            },
+            "description": "Target/link of the list item when clicking on it",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/tile.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/tile.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "The tile title",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | (ReactElement<unknown, string | JSXElementConstructor<any>> & string) | (Iterable<ReactNode> & string) | (ReactPortal & string) | (Promise<...> & string) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | (ReactElement<unknown, string | JSXElementConstructor<any>> & string) | (Iterable<ReactNode> & string) | (ReactPortal & string) | (Promise<...> & string) | undefined"
+            }
+          }
+        },
+        "headingLevel": {
+          "name": "headingLevel",
+          "description": "The tile title heading level",
+          "type": {
+            "required": false,
+            "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\"",
+            "name": "enum",
+            "value": [
+              "h1",
+              "h2",
+              "h3",
+              "h4",
+              "h5"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\""
+            },
+            "defaultValue": {
+              "summary": "'h2'"
+            }
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "description": "The tile subtitle",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "backgroundColor": {
+          "name": "backgroundColor",
+          "description": "The background color",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "backgroundImage": {
+          "name": "backgroundImage",
+          "description": "The background image",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "gradient": {
+          "name": "gradient",
+          "description": "Whether to create a gradient based on the backgroung color or not",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "The width Tile square (css value). By default it will use the\nwidth of the provided container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "descriptionSlideUp": {
+          "name": "descriptionSlideUp",
+          "description": "Whether to slide up the description when the mouse is over the tile.\nCan be useful if the description text is long.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "link": {
+          "name": "link",
+          "description": "Target/link of the list item when clicking on it",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactElement<{ [key: string]: unknown; }, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<{ [key: string]: unknown; }, string | JSXElementConstructor<any>>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

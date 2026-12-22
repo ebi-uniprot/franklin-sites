@@ -1,0 +1,51 @@
+{
+  "components": {
+    "core-loader": {
+      "id": "core-loader",
+      "path": "./stories/Loader.stories.tsx",
+      "name": "LoaderComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Loader",
+        "exportName": "Loader",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "progress": {
+            "name": "progress",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/loader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/loader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "progress": {
+          "name": "progress",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

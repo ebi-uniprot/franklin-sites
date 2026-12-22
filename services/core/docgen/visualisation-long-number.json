@@ -1,0 +1,14 @@
+{
+  "components": {
+    "visualisation-long-number": {
+      "id": "visualisation-long-number",
+      "path": "./stories/LongNumber.stories.tsx",
+      "name": "Longnumber",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nstories/LongNumber.stories.tsx: (3:0)\n> 3 | export default {\n    | ^\n\n./stories/LongNumber.stories.tsx:\nimport { LongNumber as LongNumberComponent } from '../src/components';\n\nexport default {\n  title: 'Visualisation/Long number',\n};\n\nexport const LongNumber = () => (\n  <LongNumberComponent>{1000000000}</LongNumberComponent>\n);\n\nexport const ShortNumber = () => (\n  <LongNumberComponent>{100}</LongNumberComponent>\n);\n"
+      }
+    }
+  }
+}

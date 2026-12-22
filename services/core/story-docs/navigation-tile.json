@@ -1,0 +1,21 @@
+{
+  "components": {
+    "navigation-tile": {
+      "id": "navigation-tile",
+      "name": "TileComponent",
+      "path": "./stories/Tile.stories.tsx",
+      "import": "import { Button, SVG, Tile as TileComponent } from 'franklin-sites';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "navigation-tile--basic-tile": {
+          "id": "navigation-tile--basic-tile",
+          "name": "Basic Tile",
+          "snippet": "const BasicTile = ({\n  title,\n  headingLevel,\n  containerSize,\n  withBackgroundImage,\n  subtitle,\n  gradient,\n  descriptionSlideUp,\n  buttonInDescription,\n  backgroundColor,\n  onClick,\n}) => (\n  <div style={{ width: containerSize }}>\n    <TileComponent\n      title={title}\n      headingLevel={headingLevel}\n      backgroundColor={backgroundColor}\n      backgroundImage={withBackgroundImage ? <SVG /> : null}\n      subtitle={subtitle}\n      gradient={gradient}\n      descriptionSlideUp={descriptionSlideUp}\n      // eslint-disable-next-line jsx-a11y/anchor-is-valid, jsx-a11y/anchor-has-content\n      link={<a />}\n    >\n      {loremIpsum()}\n      {buttonInDescription && (\n        <div>\n          <Button\n            // eslint-disable-next-line @typescript-eslint/ban-ts-comment\n            // @ts-expect-error\n            onClick={onClick}\n          >\n            Some button\n          </Button>\n        </div>\n      )}\n    </TileComponent>\n  </div>\n);",
+          "template": [
+            "const BasicTile = ({\n  title,\n  headingLevel,\n  containerSize,\n  withBackgroundImage,\n  subtitle,\n  gradient,\n  descriptionSlideUp,\n  buttonInDescription,\n  backgroundColor,\n  onClick,\n}) => (\n  <div style={{ width: containerSize }}>\n    <TileComponent\n      title={title}\n      headingLevel={headingLevel}\n      backgroundColor={backgroundColor}\n      backgroundImage={withBackgroundImage ? <SVG /> : null}\n      subtitle={subtitle}\n      gradient={gradient}\n      descriptionSlideUp={descriptionSlideUp}\n      // eslint-disable-next-line jsx-a11y/anchor-is-valid, jsx-a11y/anchor-has-content\n      link={<a />}\n    >\n      {loremIpsum()}\n      {buttonInDescription && (\n        <div>\n          <Button\n            // eslint-disable-next-line @typescript-eslint/ban-ts-comment\n            // @ts-expect-error\n            onClick={onClick}\n          >\n            Some button\n          </Button>\n        </div>\n      )}\n    </TileComponent>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

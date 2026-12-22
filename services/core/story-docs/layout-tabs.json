@@ -1,0 +1,61 @@
+{
+  "components": {
+    "layout-tabs": {
+      "id": "layout-tabs",
+      "name": "Tabs",
+      "path": "./stories/Tabs.stories.tsx",
+      "import": "import { ConfigureIcon, Tab, Tabs } from 'franklin-sites';",
+      "stories": {
+        "layout-tabs--unmanaged-tabs": {
+          "id": "layout-tabs--unmanaged-tabs",
+          "name": "Unmanaged Tabs",
+          "snippet": "const UnmanagedTabs = () => (\n  <Tabs>\n    <Tab\n      title={\n        <>\n          Title 1\n          <ConfigureIcon\n            style={{ verticalAlign: 'text-top' }}\n            width={16}\n            height={16}\n          />\n        </>\n      }\n    >\n      {loremIpsum({ count: 2 })}\n    </Tab>\n    <Tab title=\"Title 2\">{loremIpsum({ count: 2 })}</Tab>\n    <Tab disabled title=\"Title 3 (disabled)\">\n      {loremIpsum({ count: 2 })}\n    </Tab>\n  </Tabs>\n);",
+          "template": [
+            "const UnmanagedTabs = () => (\n  <Tabs>\n    <Tab\n      title={\n        <>\n          Title 1\n          <ConfigureIcon\n            style={{ verticalAlign: 'text-top' }}\n            width={16}\n            height={16}\n          />\n        </>\n      }\n    >\n      {loremIpsum({ count: 2 })}\n    </Tab>\n    <Tab title=\"Title 2\">{loremIpsum({ count: 2 })}</Tab>\n    <Tab disabled title=\"Title 3 (disabled)\">\n      {loremIpsum({ count: 2 })}\n    </Tab>\n  </Tabs>\n);"
+          ]
+        },
+        "layout-tabs--unmanaged-tabs-box-styling": {
+          "id": "layout-tabs--unmanaged-tabs-box-styling",
+          "name": "Unmanaged Tabs Box Styling",
+          "snippet": "const UnmanagedTabsBoxStyling = () => (\n  <Tabs bordered>\n    <Tab\n      title={\n        <>\n          Title 1\n          <ConfigureIcon\n            style={{ verticalAlign: 'text-top' }}\n            width={16}\n            height={16}\n          />\n        </>\n      }\n    >\n      {loremIpsum({ count: 2 })}\n    </Tab>\n    <Tab title=\"Title 2\">{loremIpsum({ count: 2 })}</Tab>\n    <Tab title=\"Title 3\">{loremIpsum({ count: 2 })}</Tab>\n  </Tabs>\n);",
+          "template": [
+            "const UnmanagedTabsBoxStyling = () => (\n  <Tabs bordered>\n    <Tab\n      title={\n        <>\n          Title 1\n          <ConfigureIcon\n            style={{ verticalAlign: 'text-top' }}\n            width={16}\n            height={16}\n          />\n        </>\n      }\n    >\n      {loremIpsum({ count: 2 })}\n    </Tab>\n    <Tab title=\"Title 2\">{loremIpsum({ count: 2 })}</Tab>\n    <Tab title=\"Title 3\">{loremIpsum({ count: 2 })}</Tab>\n  </Tabs>\n);"
+          ]
+        },
+        "layout-tabs--unmanaged-tabs-with-different-default": {
+          "id": "layout-tabs--unmanaged-tabs-with-different-default",
+          "name": "Unmanaged Tabs With Different Default",
+          "snippet": "const UnmanagedTabsWithDifferentDefault = () => (\n  <Tabs>\n    <Tab\n      title={\n        <>\n          Title 1\n          <ConfigureIcon\n            style={{ verticalAlign: 'text-top' }}\n            width={16}\n            height={16}\n          />\n        </>\n      }\n    >\n      {loremIpsum({ count: 2 })}\n    </Tab>\n    <Tab title=\"Title 2\">{loremIpsum({ count: 2 })}</Tab>\n    <Tab title=\"Title 3 (default)\" defaultSelected>\n      {loremIpsum({ count: 2 })}\n    </Tab>\n  </Tabs>\n);",
+          "template": [
+            "const UnmanagedTabsWithDifferentDefault = () => (\n  <Tabs>\n    <Tab\n      title={\n        <>\n          Title 1\n          <ConfigureIcon\n            style={{ verticalAlign: 'text-top' }}\n            width={16}\n            height={16}\n          />\n        </>\n      }\n    >\n      {loremIpsum({ count: 2 })}\n    </Tab>\n    <Tab title=\"Title 2\">{loremIpsum({ count: 2 })}</Tab>\n    <Tab title=\"Title 3 (default)\" defaultSelected>\n      {loremIpsum({ count: 2 })}\n    </Tab>\n  </Tabs>\n);"
+          ]
+        },
+        "layout-tabs--managed-tabs": {
+          "id": "layout-tabs--managed-tabs",
+          "name": "Managed Tabs",
+          "snippet": "const ManagedTabs = () => <ManagedTabsComponent />;",
+          "template": [
+            "const ManagedTabs = () => <ManagedTabsComponent />;"
+          ]
+        },
+        "layout-tabs--managed-tabs-with-links": {
+          "id": "layout-tabs--managed-tabs-with-links",
+          "name": "Managed Tabs With Links",
+          "snippet": "const ManagedTabsWithLinks = () => <ManagedTabsWithLinksComponent />;",
+          "template": [
+            "const ManagedTabsWithLinks = () => <ManagedTabsWithLinksComponent />;"
+          ]
+        },
+        "layout-tabs--cached-tabs": {
+          "id": "layout-tabs--cached-tabs",
+          "name": "Cached Tabs",
+          "snippet": "const CachedTabs = () => (\n  <Tabs>\n    <Tab\n      cache\n      title={\n        <>\n          Title 1\n          <ConfigureIcon\n            style={{ verticalAlign: 'text-top' }}\n            width={16}\n            height={16}\n          />\n        </>\n      }\n    >\n      {loremIpsum({ count: 2 })}\n    </Tab>\n    <Tab title=\"Title 2\">{loremIpsum({ count: 2 })}</Tab>\n    <Tab cache title=\"Title 3\">\n      {loremIpsum({ count: 2 })}\n    </Tab>\n  </Tabs>\n);",
+          "template": [
+            "const CachedTabs = () => (\n  <Tabs>\n    <Tab\n      cache\n      title={\n        <>\n          Title 1\n          <ConfigureIcon\n            style={{ verticalAlign: 'text-top' }}\n            width={16}\n            height={16}\n          />\n        </>\n      }\n    >\n      {loremIpsum({ count: 2 })}\n    </Tab>\n    <Tab title=\"Title 2\">{loremIpsum({ count: 2 })}</Tab>\n    <Tab cache title=\"Title 3\">\n      {loremIpsum({ count: 2 })}\n    </Tab>\n  </Tabs>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

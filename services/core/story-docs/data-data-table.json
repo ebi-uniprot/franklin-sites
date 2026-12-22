@@ -1,0 +1,37 @@
+{
+  "components": {
+    "data-data-table": {
+      "id": "data-data-table",
+      "name": "DataTableComponent",
+      "path": "./stories/DataTable.stories.tsx",
+      "import": "import {\n  DataDecorator,\n  DataLoaderDecorator,\n  DataTable as DataTableComponent,\n  DataTableWithLoader as DataTableWithLoaderComponent,\n} from 'franklin-sites';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "data-data-table--data-table": {
+          "id": "data-data-table--data-table",
+          "name": "Data Table",
+          "snippet": "const DataTable = (args) => {\n  const { isSelectable, onSelectionChange, clickToLoad, ...restArgs } = args;\n  const finalOnSelectionChange = isSelectable ? onSelectionChange : undefined;\n\n  return (\n    <DataDecorator>\n      {(props: CommonProps) => (\n        <DataTableComponent\n          {...props}\n          {...restArgs}\n          onSelectionChange={finalOnSelectionChange}\n          columns={columns}\n        />\n      )}\n    </DataDecorator>\n  );\n};",
+          "template": [
+            "const DataTable = (args) => {\n  const { isSelectable, onSelectionChange, clickToLoad, ...restArgs } = args;\n  const finalOnSelectionChange = isSelectable ? onSelectionChange : undefined;\n\n  return (\n    <DataDecorator>\n      {(props: CommonProps) => (\n        <DataTableComponent\n          {...props}\n          {...restArgs}\n          onSelectionChange={finalOnSelectionChange}\n          columns={columns}\n        />\n      )}\n    </DataDecorator>\n  );\n};"
+          ]
+        },
+        "data-data-table--data-table-with-loader": {
+          "id": "data-data-table--data-table-with-loader",
+          "name": "Data Table With Loader",
+          "snippet": "const DataTableWithLoader = (args) => {\n  const { isSelectable, onSelectionChange, ...restArgs } = args;\n  const finalOnSelectionChange = isSelectable ? onSelectionChange : undefined;\n\n  return (\n    <DataLoaderDecorator>\n      {(props: CommonProps & WrapperProps<DataType>) => (\n        <DataTableWithLoaderComponent\n          {...props}\n          {...restArgs}\n          onSelectionChange={finalOnSelectionChange}\n          columns={columns}\n        />\n      )}\n    </DataLoaderDecorator>\n  );\n};",
+          "template": [
+            "const DataTableWithLoader = (args) => {\n  const { isSelectable, onSelectionChange, ...restArgs } = args;\n  const finalOnSelectionChange = isSelectable ? onSelectionChange : undefined;\n\n  return (\n    <DataLoaderDecorator>\n      {(props: CommonProps & WrapperProps<DataType>) => (\n        <DataTableWithLoaderComponent\n          {...props}\n          {...restArgs}\n          onSelectionChange={finalOnSelectionChange}\n          columns={columns}\n        />\n      )}\n    </DataLoaderDecorator>\n  );\n};"
+          ]
+        },
+        "data-data-table--data-table-column-loading": {
+          "id": "data-data-table--data-table-column-loading",
+          "name": "Data Table Column Loading",
+          "snippet": "const DataTableColumnLoading = (args) => {\n  const { isSelectable, onSelectionChange, ...restArgs } = args;\n  const finalOnSelectionChange = isSelectable ? onSelectionChange : undefined;\n\n  return (\n    <DataLoaderDecorator>\n      {(props: CommonProps & WrapperProps<DataType>) => (\n        <DataTableWithLoaderComponent\n          {...props}\n          {...restArgs}\n          onSelectionChange={finalOnSelectionChange}\n          loading\n          columns={[\n            ...columns,\n            {\n              label: 'Column 6',\n              name: 'content6',\n              // eslint-disable-next-line @typescript-eslint/ban-ts-comment\n              // @ts-ignore we know it doesn't exist, it's on purpose\n              render: (row) => row.content6.complexValue,\n            },\n          ]}\n        />\n      )}\n    </DataLoaderDecorator>\n  );\n};",
+          "template": [
+            "const DataTableColumnLoading = (args) => {\n  const { isSelectable, onSelectionChange, ...restArgs } = args;\n  const finalOnSelectionChange = isSelectable ? onSelectionChange : undefined;\n\n  return (\n    <DataLoaderDecorator>\n      {(props: CommonProps & WrapperProps<DataType>) => (\n        <DataTableWithLoaderComponent\n          {...props}\n          {...restArgs}\n          onSelectionChange={finalOnSelectionChange}\n          loading\n          columns={[\n            ...columns,\n            {\n              label: 'Column 6',\n              name: 'content6',\n              // eslint-disable-next-line @typescript-eslint/ban-ts-comment\n              // @ts-ignore we know it doesn't exist, it's on purpose\n              render: (row) => row.content6.complexValue,\n            },\n          ]}\n        />\n      )}\n    </DataLoaderDecorator>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

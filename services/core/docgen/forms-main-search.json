@@ -1,0 +1,264 @@
+{
+  "components": {
+    "forms-main-search": {
+      "id": "forms-main-search",
+      "path": "./stories/MainSearch.stories.tsx",
+      "name": "MainSearchComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MainSearch",
+        "exportName": "default",
+        "filePath": "src/components/main-search.tsx",
+        "props": {
+          "onSubmit": {
+            "name": "onSubmit",
+            "required": true,
+            "type": {
+              "name": "((e: SyntheticEvent<Element, Event>) => void) & SubmitEventHandler<HTMLInputElement>"
+            },
+            "description": "Action performed upon search submission",
+            "defaultValue": null,
+            "parent": {
+              "name": "MainSearchProps",
+              "fileName": "src/components/main-search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/main-search.tsx"
+              },
+              {
+                "name": "DOMAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onTextChange": {
+            "name": "onTextChange",
+            "required": true,
+            "type": {
+              "name": "(selectedValue: string) => void"
+            },
+            "description": "What happens when text is typed in the search box",
+            "defaultValue": null,
+            "parent": {
+              "name": "MainSearchProps",
+              "fileName": "src/components/main-search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/main-search.tsx"
+              }
+            ]
+          },
+          "searchTerm": {
+            "name": "searchTerm",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The search term",
+            "defaultValue": null,
+            "parent": {
+              "name": "MainSearchProps",
+              "fileName": "src/components/main-search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/main-search.tsx"
+              }
+            ]
+          },
+          "namespaces": {
+            "name": "namespaces",
+            "required": false,
+            "type": {
+              "name": "Record<string, string>"
+            },
+            "description": "An object representing the different namespace options",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "MainSearchProps",
+              "fileName": "src/components/main-search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/main-search.tsx"
+              }
+            ]
+          },
+          "onNamespaceChange": {
+            "name": "onNamespaceChange",
+            "required": false,
+            "type": {
+              "name": "(namespace: string) => void"
+            },
+            "description": "What happens when a namespace is changed in the dropdown",
+            "defaultValue": null,
+            "parent": {
+              "name": "MainSearchProps",
+              "fileName": "src/components/main-search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/main-search.tsx"
+              }
+            ]
+          },
+          "selectedNamespace": {
+            "name": "selectedNamespace",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The selected namespace in the dropdown",
+            "defaultValue": null,
+            "parent": {
+              "name": "MainSearchProps",
+              "fileName": "src/components/main-search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/main-search.tsx"
+              }
+            ]
+          },
+          "secondaryButtons": {
+            "name": "secondaryButtons",
+            "required": false,
+            "type": {
+              "name": "{ label: string; action: () => void; }[]",
+              "element": {
+                "name": "{ label: string; action: () => void; }"
+              }
+            },
+            "description": "A list of objects representing secondary buttons and their actions",
+            "defaultValue": null,
+            "parent": {
+              "name": "MainSearchProps",
+              "fileName": "src/components/main-search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/main-search.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "onSubmit": {
+          "name": "onSubmit",
+          "description": "Action performed upon search submission",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "((e: SyntheticEvent<Element, Event>) => void) & SubmitEventHandler<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "((e: SyntheticEvent<Element, Event>) => void) & SubmitEventHandler<HTMLInputElement>"
+            }
+          }
+        },
+        "onTextChange": {
+          "name": "onTextChange",
+          "description": "What happens when text is typed in the search box",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(selectedValue: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(selectedValue: string) => void"
+            }
+          }
+        },
+        "searchTerm": {
+          "name": "searchTerm",
+          "description": "The search term",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "namespaces": {
+          "name": "namespaces",
+          "description": "An object representing the different namespace options",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<string, string>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<string, string>"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "onNamespaceChange": {
+          "name": "onNamespaceChange",
+          "description": "What happens when a namespace is changed in the dropdown",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(namespace: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(namespace: string) => void"
+            }
+          }
+        },
+        "selectedNamespace": {
+          "name": "selectedNamespace",
+          "description": "The selected namespace in the dropdown",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "secondaryButtons": {
+          "name": "secondaryButtons",
+          "description": "A list of objects representing secondary buttons and their actions",
+          "type": {
+            "required": false,
+            "raw": "{ label: string; action: () => void; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ label: string; action: () => void; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ label: string; action: () => void; }[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "layout-card": {
+      "id": "layout-card",
+      "name": "CardComponent",
+      "path": "./stories/Card.stories.tsx",
+      "import": "import { Card as CardComponent, SwissProtIcon } from 'franklin-sites';",
+      "stories": {
+        "layout-card--card": {
+          "id": "layout-card--card",
+          "name": "Card",
+          "snippet": "const Card = ({ hasHeader, hasCheckbox, hasHeaderSeparator, hasLinks }) => (\n  <CardComponent\n    header={\n      hasHeader ? (\n        <>\n          {hasCheckbox && <input type=\"checkbox\" />}\n          <h2>\n            Title{' '}\n            <a className=\"medium\" href=\"/#\">\n              APOE_HUMAN - P02649\n            </a>\n          </h2>\n        </>\n      ) : undefined\n    }\n    headerSeparator={hasHeaderSeparator}\n    links={\n      hasLinks\n        ? links.map(({ name, color, link }) => (\n            <ActionLink\n              key={link}\n              name={name}\n              color={color}\n              link={`${window.parent.location.href.split('#')[0]}${link}`}\n            />\n          ))\n        : undefined\n    }\n  >\n    {getLipsumSentences()}\n  </CardComponent>\n);",
+          "template": [
+            "const Card = ({ hasHeader, hasCheckbox, hasHeaderSeparator, hasLinks }) => (\n  <CardComponent\n    header={\n      hasHeader ? (\n        <>\n          {hasCheckbox && <input type=\"checkbox\" />}\n          <h2>\n            Title{' '}\n            <a className=\"medium\" href=\"/#\">\n              APOE_HUMAN - P02649\n            </a>\n          </h2>\n        </>\n      ) : undefined\n    }\n    headerSeparator={hasHeaderSeparator}\n    links={\n      hasLinks\n        ? links.map(({ name, color, link }) => (\n            <ActionLink\n              key={link}\n              name={name}\n              color={color}\n              link={`${window.parent.location.href.split('#')[0]}${link}`}\n            />\n          ))\n        : undefined\n    }\n  >\n    {getLipsumSentences()}\n  </CardComponent>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

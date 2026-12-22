@@ -1,0 +1,389 @@
+{
+  "v": 1,
+  "components": {
+    "layout": {
+      "id": "layout",
+      "name": "AccordionSearchComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout.json#/components/layout"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout.json#/components/layout"
+      }
+    },
+    "forms": {
+      "id": "forms",
+      "name": "A",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms.json#/components/forms"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms.json#/components/forms"
+      }
+    },
+    "visualisation": {
+      "id": "visualisation",
+      "name": "DoughnutChartComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/visualisation.json#/components/visualisation"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/visualisation.json#/components/visualisation"
+      }
+    },
+    "forms-button": {
+      "id": "forms-button",
+      "name": "ButtonComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-button.json#/components/forms-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-button.json#/components/forms-button"
+      }
+    },
+    "layout-card": {
+      "id": "layout-card",
+      "name": "CardComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-card.json#/components/layout-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-card.json#/components/layout-card"
+      }
+    },
+    "core-chip": {
+      "id": "core-chip",
+      "name": "ChipComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-chip.json#/components/core-chip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-chip.json#/components/core-chip"
+      }
+    },
+    "layout-codeblock": {
+      "id": "layout-codeblock",
+      "name": "CodeBlockComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-codeblock.json#/components/layout-codeblock"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-codeblock.json#/components/layout-codeblock"
+      }
+    },
+    "core-colours": {
+      "id": "core-colours",
+      "name": "Colours",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-colours.json#/components/core-colours"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-colours.json#/components/core-colours"
+      }
+    },
+    "data-data-list": {
+      "id": "data-data-list",
+      "name": "DataListComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-data-list.json#/components/data-data-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-data-list.json#/components/data-data-list"
+      }
+    },
+    "data-data-table": {
+      "id": "data-data-table",
+      "name": "DataTableComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-data-table.json#/components/data-data-table"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-data-table.json#/components/data-data-table"
+      }
+    },
+    "data-decorated-list-item": {
+      "id": "data-decorated-list-item",
+      "name": "DecoratedListItemComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-decorated-list-item.json#/components/data-decorated-list-item"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-decorated-list-item.json#/components/data-decorated-list-item"
+      }
+    },
+    "forms-dropdown": {
+      "id": "forms-dropdown",
+      "name": "ControlledDropdownComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-dropdown.json#/components/forms-dropdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-dropdown.json#/components/forms-dropdown"
+      }
+    },
+    "data-ellipsis-reveal": {
+      "id": "data-ellipsis-reveal",
+      "name": "EllipsisReveal",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-ellipsis-reveal.json#/components/data-ellipsis-reveal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-ellipsis-reveal.json#/components/data-ellipsis-reveal"
+      }
+    },
+    "biocomponents-evidence-tag": {
+      "id": "biocomponents-evidence-tag",
+      "name": "EvidenceTagComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/biocomponents-evidence-tag.json#/components/biocomponents-evidence-tag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/biocomponents-evidence-tag.json#/components/biocomponents-evidence-tag"
+      }
+    },
+    "data-expandable-list": {
+      "id": "data-expandable-list",
+      "name": "ExpandableListComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-expandable-list.json#/components/data-expandable-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-expandable-list.json#/components/data-expandable-list"
+      }
+    },
+    "core-external-link": {
+      "id": "core-external-link",
+      "name": "EL",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-external-link.json#/components/core-external-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-external-link.json#/components/core-external-link"
+      }
+    },
+    "core-grid": {
+      "id": "core-grid",
+      "name": "Grid",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-grid.json#/components/core-grid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-grid.json#/components/core-grid"
+      }
+    },
+    "layout-header": {
+      "id": "layout-header",
+      "name": "Header",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-header.json#/components/layout-header"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-header.json#/components/layout-header"
+      }
+    },
+    "layout-hero-container": {
+      "id": "layout-hero-container",
+      "name": "HeroContainerComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-hero-container.json#/components/layout-hero-container"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-hero-container.json#/components/layout-hero-container"
+      }
+    },
+    "layout-hero-header": {
+      "id": "layout-hero-header",
+      "name": "HH",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-hero-header.json#/components/layout-hero-header"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-hero-header.json#/components/layout-hero-header"
+      }
+    },
+    "visualisation-histogram": {
+      "id": "visualisation-histogram",
+      "name": "HistogramComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/visualisation-histogram.json#/components/visualisation-histogram"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/visualisation-histogram.json#/components/visualisation-histogram"
+      }
+    },
+    "forms-histogram-filter": {
+      "id": "forms-histogram-filter",
+      "name": "HistogramFilterComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-histogram-filter.json#/components/forms-histogram-filter"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-histogram-filter.json#/components/forms-histogram-filter"
+      }
+    },
+    "core-icons": {
+      "id": "core-icons",
+      "name": "IconComponents",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-icons.json#/components/core-icons"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-icons.json#/components/core-icons"
+      }
+    },
+    "data-info-list": {
+      "id": "data-info-list",
+      "name": "InfoList",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-info-list.json#/components/data-info-list"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-info-list.json#/components/data-info-list"
+      }
+    },
+    "core-loader": {
+      "id": "core-loader",
+      "name": "LoaderComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-loader.json#/components/core-loader"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-loader.json#/components/core-loader"
+      }
+    },
+    "visualisation-long-number": {
+      "id": "visualisation-long-number",
+      "name": "Longnumber",
+      "docgen": {
+        "$ref": "../services/core/docgen/visualisation-long-number.json#/components/visualisation-long-number"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/visualisation-long-number.json#/components/visualisation-long-number"
+      }
+    },
+    "forms-main-search": {
+      "id": "forms-main-search",
+      "name": "MainSearchComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-main-search.json#/components/forms-main-search"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-main-search.json#/components/forms-main-search"
+      }
+    },
+    "layout-message": {
+      "id": "layout-message",
+      "name": "Message",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-message.json#/components/layout-message"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-message.json#/components/layout-message"
+      }
+    },
+    "layout-page-intro": {
+      "id": "layout-page-intro",
+      "name": "PageIntro",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-page-intro.json#/components/layout-page-intro"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-page-intro.json#/components/layout-page-intro"
+      }
+    },
+    "forms-search-input": {
+      "id": "forms-search-input",
+      "name": "SearchInput",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-search-input.json#/components/forms-search-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-search-input.json#/components/forms-search-input"
+      }
+    },
+    "biocomponents-sequence": {
+      "id": "biocomponents-sequence",
+      "name": "SequenceComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/biocomponents-sequence.json#/components/biocomponents-sequence"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/biocomponents-sequence.json#/components/biocomponents-sequence"
+      }
+    },
+    "forms-sequence-submission": {
+      "id": "forms-sequence-submission",
+      "name": "SequenceSubmissionComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-sequence-submission.json#/components/forms-sequence-submission"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-sequence-submission.json#/components/forms-sequence-submission"
+      }
+    },
+    "layout-sliding-panel": {
+      "id": "layout-sliding-panel",
+      "name": "SlidingPanelComponent as SlidingPanelLR",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-sliding-panel.json#/components/layout-sliding-panel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-sliding-panel.json#/components/layout-sliding-panel"
+      }
+    },
+    "layout-tabs": {
+      "id": "layout-tabs",
+      "name": "Tabs",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-tabs.json#/components/layout-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-tabs.json#/components/layout-tabs"
+      }
+    },
+    "navigation-tile": {
+      "id": "navigation-tile",
+      "name": "TileComponent",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-tile.json#/components/navigation-tile"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-tile.json#/components/navigation-tile"
+      }
+    },
+    "forms-toggleswitch": {
+      "id": "forms-toggleswitch",
+      "name": "ToggleSwitch",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-toggleswitch.json#/components/forms-toggleswitch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-toggleswitch.json#/components/forms-toggleswitch"
+      }
+    },
+    "forms-tree-select": {
+      "id": "forms-tree-select",
+      "name": "TS",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-tree-select.json#/components/forms-tree-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-tree-select.json#/components/forms-tree-select"
+      }
+    },
+    "core-typography": {
+      "id": "core-typography",
+      "name": "Typography",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-typography.json#/components/core-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-typography.json#/components/core-typography"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

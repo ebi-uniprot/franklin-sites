@@ -1,0 +1,77 @@
+{
+  "components": {
+    "forms-sequence-submission": {
+      "id": "forms-sequence-submission",
+      "name": "SequenceSubmissionComponent",
+      "path": "./stories/SequenceSubmission.stories.tsx",
+      "import": "import { SequenceSubmission as SequenceSubmissionComponent } from 'franklin-sites';",
+      "stories": {
+        "forms-sequence-submission--sequence-submission": {
+          "id": "forms-sequence-submission--sequence-submission",
+          "name": "Sequence Submission",
+          "snippet": "const SequenceSubmission = () => (\n  <SequenceSubmissionComponent placeholder=\"Enter a sequence...\" />\n);",
+          "template": [
+            "const SequenceSubmission = () => (\n  <SequenceSubmissionComponent placeholder=\"Enter a sequence...\" />\n);"
+          ]
+        },
+        "forms-sequence-submission--with-invalid-sequence-error": {
+          "id": "forms-sequence-submission--with-invalid-sequence-error",
+          "name": "With Invalid Sequence Error",
+          "snippet": "const WithInvalidSequenceError = () => (\n  <SequenceSubmissionComponent\n    placeholder=\"Enter a sequence...\"\n    defaultValue=\"ACTGUACTGUACTGU+\"\n  />\n);",
+          "template": [
+            "const WithInvalidSequenceError = () => (\n  <SequenceSubmissionComponent\n    placeholder=\"Enter a sequence...\"\n    defaultValue=\"ACTGUACTGUACTGU+\"\n  />\n);"
+          ]
+        },
+        "forms-sequence-submission--with-multiple-sequences": {
+          "id": "forms-sequence-submission--with-multiple-sequences",
+          "name": "With Multiple Sequences",
+          "snippet": "const WithMultipleSequences = () => (\n  <SequenceSubmissionComponent\n    placeholder=\"Enter a sequence...\"\n    defaultValue={multipleSequences1}\n  />\n);",
+          "template": [
+            "const WithMultipleSequences = () => (\n  <SequenceSubmissionComponent\n    placeholder=\"Enter a sequence...\"\n    defaultValue={multipleSequences1}\n  />\n);"
+          ]
+        },
+        "forms-sequence-submission--with-multiple-sequences-warning": {
+          "id": "forms-sequence-submission--with-multiple-sequences-warning",
+          "name": "With Multiple Sequences Warning",
+          "snippet": "const WithMultipleSequencesWarning = () => (\n  <SequenceSubmissionComponent\n    placeholder=\"Enter a sequence...\"\n    defaultValue={multipleSequences2}\n  />\n);",
+          "template": [
+            "const WithMultipleSequencesWarning = () => (\n  <SequenceSubmissionComponent\n    placeholder=\"Enter a sequence...\"\n    defaultValue={multipleSequences2}\n  />\n);"
+          ]
+        },
+        "forms-sequence-submission--with-too-few-sequences-error": {
+          "id": "forms-sequence-submission--with-too-few-sequences-error",
+          "name": "With Too Few Sequences Error",
+          "snippet": "const WithTooFewSequencesError = () => (\n  <SequenceSubmissionComponent\n    placeholder=\"Enter a sequence...\"\n    defaultValue={multipleSequences3}\n    minimumSequences={2}\n  />\n);",
+          "template": [
+            "const WithTooFewSequencesError = () => (\n  <SequenceSubmissionComponent\n    placeholder=\"Enter a sequence...\"\n    defaultValue={multipleSequences3}\n    minimumSequences={2}\n  />\n);"
+          ]
+        },
+        "forms-sequence-submission--with-too-many-sequences-error": {
+          "id": "forms-sequence-submission--with-too-many-sequences-error",
+          "name": "With Too Many Sequences Error",
+          "snippet": "const WithTooManySequencesError = () => (\n  <SequenceSubmissionComponent\n    placeholder=\"Enter a sequence...\"\n    defaultValue={multipleSequences4}\n    maximumSequences={3}\n  />\n);",
+          "template": [
+            "const WithTooManySequencesError = () => (\n  <SequenceSubmissionComponent\n    placeholder=\"Enter a sequence...\"\n    defaultValue={multipleSequences4}\n    maximumSequences={3}\n  />\n);"
+          ]
+        },
+        "forms-sequence-submission--with-duplicate-identifiers-error": {
+          "id": "forms-sequence-submission--with-duplicate-identifiers-error",
+          "name": "With Duplicate Identifiers Error",
+          "snippet": "const WithDuplicateIdentifiersError = () => (\n  <SequenceSubmissionComponent\n    placeholder=\"Enter a sequence...\"\n    defaultValue={multipleSequences5}\n    noDuplicateID\n  />\n);",
+          "template": [
+            "const WithDuplicateIdentifiersError = () => (\n  <SequenceSubmissionComponent\n    placeholder=\"Enter a sequence...\"\n    defaultValue={multipleSequences5}\n    noDuplicateID\n  />\n);"
+          ]
+        },
+        "forms-sequence-submission--dynamically-change-value": {
+          "id": "forms-sequence-submission--dynamically-change-value",
+          "name": "Dynamically Change Value",
+          "snippet": "const DynamicallyChangeValue = () => {\n  const [sequence, setSequence] = useState('ACTG');\n  const [likelyType, setLikelyType] = useState<SequenceObject['likelyType']>();\n\n  return (\n    <form>\n      <SequenceSubmissionComponent\n        placeholder=\"Enter a sequence...\"\n        value={sequence}\n        onChange={(event) => {\n          setSequence(event[0]?.sequence);\n          setLikelyType(event[0]?.likelyType);\n        }}\n      />\n      <p>\n        Sequence:\n        <output>{sequence}</output>\n      </p>\n      <p>\n        Likely type:\n        <output>{likelyType}</output>\n      </p>\n      <input\n        type=\"reset\"\n        onClick={(e) => {\n          e.preventDefault();\n          setSequence('');\n        }}\n      />\n      <input\n        type=\"button\"\n        value=\"async load sequence\"\n        onClick={() => setSequence('ACTGUACTGUACTGU')}\n      />\n    </form>\n  );\n};",
+          "template": [
+            "const DynamicallyChangeValue = () => {\n  const [sequence, setSequence] = useState('ACTG');\n  const [likelyType, setLikelyType] = useState<SequenceObject['likelyType']>();\n\n  return (\n    <form>\n      <SequenceSubmissionComponent\n        placeholder=\"Enter a sequence...\"\n        value={sequence}\n        onChange={(event) => {\n          setSequence(event[0]?.sequence);\n          setLikelyType(event[0]?.likelyType);\n        }}\n      />\n      <p>\n        Sequence:\n        <output>{sequence}</output>\n      </p>\n      <p>\n        Likely type:\n        <output>{likelyType}</output>\n      </p>\n      <input\n        type=\"reset\"\n        onClick={(e) => {\n          e.preventDefault();\n          setSequence('');\n        }}\n      />\n      <input\n        type=\"button\"\n        value=\"async load sequence\"\n        onClick={() => setSequence('ACTGUACTGUACTGU')}\n      />\n    </form>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,310 @@
+{
+  "components": {
+    "data-decorated-list-item": {
+      "id": "data-decorated-list-item",
+      "path": "./stories/DecoratedListItem.stories.tsx",
+      "name": "DecoratedListItemComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DecoratedListItem",
+        "exportName": "DecoratedListItem",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Title",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/decorated-list-item.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/decorated-list-item.tsx"
+              }
+            ]
+          },
+          "highlight": {
+            "name": "highlight",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Make this item visually stand-out",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/decorated-list-item.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/decorated-list-item.tsx"
+              }
+            ]
+          },
+          "link": {
+            "name": "link",
+            "required": false,
+            "type": {
+              "name": "ReactElement<{ [key: string]: unknown; }, string | JSXElementConstructor<any>>"
+            },
+            "description": "Target/link of the list item when clicking on it",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/decorated-list-item.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/decorated-list-item.tsx"
+              }
+            ]
+          },
+          "compact": {
+            "name": "compact",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Compact style",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/decorated-list-item.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/decorated-list-item.tsx"
+              }
+            ]
+          },
+          "hideTitle": {
+            "name": "hideTitle",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Hide the title",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/decorated-list-item.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/decorated-list-item.tsx"
+              }
+            ]
+          },
+          "inline": {
+            "name": "inline",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Attempts to keep the element horizontally aligned with its siblings",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/decorated-list-item.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/decorated-list-item.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Optional CSS classnames to be passed down from the parent component",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/decorated-list-item.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/decorated-list-item.tsx"
+              }
+            ]
+          },
+          "altStyle": {
+            "name": "altStyle",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Switches to an alternative style for the decorative line",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/decorated-list-item.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/decorated-list-item.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PropsWithChildren",
+              "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Title",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "highlight": {
+          "name": "highlight",
+          "description": "Make this item visually stand-out",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "link": {
+          "name": "link",
+          "description": "Target/link of the list item when clicking on it",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactElement<{ [key: string]: unknown; }, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<{ [key: string]: unknown; }, string | JSXElementConstructor<any>>"
+            }
+          }
+        },
+        "compact": {
+          "name": "compact",
+          "description": "Compact style",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "hideTitle": {
+          "name": "hideTitle",
+          "description": "Hide the title",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "inline": {
+          "name": "inline",
+          "description": "Attempts to keep the element horizontally aligned with its siblings",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Optional CSS classnames to be passed down from the parent component",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "altStyle": {
+          "name": "altStyle",
+          "description": "Switches to an alternative style for the decorative line",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

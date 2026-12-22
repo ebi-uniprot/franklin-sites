@@ -1,0 +1,29 @@
+{
+  "components": {
+    "forms-tree-select": {
+      "id": "forms-tree-select",
+      "name": "TS",
+      "path": "./stories/TreeSelect.stories.tsx",
+      "import": "import { TreeSelect as TS } from 'franklin-sites';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "forms-tree-select--tree-select": {
+          "id": "forms-tree-select--tree-select",
+          "name": "Tree Select",
+          "snippet": "const TreeSelect = ({ label, variant, onSelect }) => (\n  <TS label={label} data={treeData} onSelect={onSelect} variant={variant} />\n);",
+          "template": [
+            "const TreeSelect = ({ label, variant, onSelect }) => (\n  <TS label={label} data={treeData} onSelect={onSelect} variant={variant} />\n);"
+          ]
+        },
+        "forms-tree-select--tree-select-with-autocomplete": {
+          "id": "forms-tree-select--tree-select-with-autocomplete",
+          "name": "Tree Select With Autocomplete",
+          "snippet": "const TreeSelectWithAutocomplete = ({ label, variant, onSelect }) => (\n  <TS\n    label={label}\n    data={treeData}\n    onSelect={onSelect}\n    autocomplete\n    autocompletePlaceholder=\"Search for item\"\n    autocompleteFilter\n    variant={variant}\n  />\n);",
+          "template": [
+            "const TreeSelectWithAutocomplete = ({ label, variant, onSelect }) => (\n  <TS\n    label={label}\n    data={treeData}\n    onSelect={onSelect}\n    autocomplete\n    autocompletePlaceholder=\"Search for item\"\n    autocompleteFilter\n    variant={variant}\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

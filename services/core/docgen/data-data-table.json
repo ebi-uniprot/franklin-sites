@@ -1,0 +1,345 @@
+{
+  "components": {
+    "data-data-table": {
+      "id": "data-data-table",
+      "path": "./stories/DataTable.stories.tsx",
+      "name": "DataTableComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DataTable",
+        "exportName": "DataTable",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "density": {
+            "name": "density",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"normal\" | \"compact\"",
+              "value": [
+                {
+                  "value": "\"normal\""
+                },
+                {
+                  "value": "\"compact\""
+                }
+              ]
+            },
+            "description": "Display density of the table (default is 'normal')",
+            "defaultValue": {
+              "value": "'normal'"
+            },
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/components/data-table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-table.tsx"
+              }
+            ]
+          },
+          "optimisedRendering": {
+            "name": "optimisedRendering",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Choose to activate optimised rendering (default: false). Do not use if\n - height of row is really tall or variable (scroll bar will jump)\n - column width changes (should be fine with \"fixedLayout\")",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/components/data-table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-table.tsx"
+              }
+            ]
+          },
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "(BasicDatum & DataType)[]",
+              "element": {
+                "name": "BasicDatum & DataType"
+              }
+            },
+            "description": "The data to be displayed",
+            "defaultValue": null,
+            "parent": {
+              "name": "RowsProps",
+              "fileName": "src/components/data-table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-table.tsx"
+              }
+            ]
+          },
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RowsProps",
+              "fileName": "src/components/data-table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-table.tsx"
+              }
+            ]
+          },
+          "getIdKey": {
+            "name": "getIdKey",
+            "required": true,
+            "type": {
+              "name": "(datum: BasicDatum & DataType, index: number, data: (BasicDatum & DataType)[]) => string"
+            },
+            "description": "A function that returns a unique ID for each of the data objects.\nSame function signature as a map function.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RowsProps",
+              "fileName": "src/components/data-table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-table.tsx"
+              }
+            ]
+          },
+          "onSelectionChange": {
+            "name": "onSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(event: MouseEvent | KeyboardEvent) => void"
+            },
+            "description": "A callback that is called whenever a user selects or unselects a row.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RowsProps",
+              "fileName": "src/components/data-table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-table.tsx"
+              }
+            ]
+          },
+          "onHeaderClick": {
+            "name": "onHeaderClick",
+            "required": false,
+            "type": {
+              "name": "(columnName: string) => void"
+            },
+            "description": "Optional event handler called when a sortable column header gets clicked\nMake sure that it doesn't change unecessarily by wrapping it in useCallback",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeadProps",
+              "fileName": "src/components/data-table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-table.tsx"
+              }
+            ]
+          },
+          "columns": {
+            "name": "columns",
+            "required": true,
+            "type": {
+              "name": "(SortableColumn<BasicDatum & DataType> | NonSortableColumn<BasicDatum & DataType>)[]",
+              "element": {
+                "name": "SortableColumn<BasicDatum & DataType> | NonSortableColumn<BasicDatum & DataType>"
+              }
+            },
+            "description": "An array of objects which specifies attributes about each column of your\ndata. Each object has label, name and render attributes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SharedProps",
+              "fileName": "src/components/data-table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-table.tsx"
+              }
+            ]
+          },
+          "fixedLayout": {
+            "name": "fixedLayout",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Table fixed layout",
+            "defaultValue": null,
+            "parent": {
+              "name": "SharedProps",
+              "fileName": "src/components/data-table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/data-table.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "density": {
+          "name": "density",
+          "description": "Display density of the table (default is 'normal')",
+          "type": {
+            "required": false,
+            "raw": "\"normal\" | \"compact\"",
+            "name": "enum",
+            "value": [
+              "normal",
+              "compact"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"normal\" | \"compact\""
+            },
+            "defaultValue": {
+              "summary": "'normal'"
+            }
+          }
+        },
+        "optimisedRendering": {
+          "name": "optimisedRendering",
+          "description": "Choose to activate optimised rendering (default: false). Do not use if\n - height of row is really tall or variable (scroll bar will jump)\n - column width changes (should be fine with \"fixedLayout\")",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "data": {
+          "name": "data",
+          "description": "The data to be displayed",
+          "type": {
+            "required": true,
+            "raw": "(BasicDatum & DataType)[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BasicDatum & DataType"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(BasicDatum & DataType)[]"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "getIdKey": {
+          "name": "getIdKey",
+          "description": "A function that returns a unique ID for each of the data objects.\nSame function signature as a map function.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(datum: BasicDatum & DataType, index: number, data: (BasicDatum & DataType)[]) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(datum: BasicDatum & DataType, index: number, data: (BasicDatum & DataType)[]) => string"
+            }
+          }
+        },
+        "onSelectionChange": {
+          "name": "onSelectionChange",
+          "description": "A callback that is called whenever a user selects or unselects a row.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: MouseEvent | KeyboardEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: MouseEvent | KeyboardEvent) => void"
+            }
+          }
+        },
+        "onHeaderClick": {
+          "name": "onHeaderClick",
+          "description": "Optional event handler called when a sortable column header gets clicked\nMake sure that it doesn't change unecessarily by wrapping it in useCallback",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(columnName: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(columnName: string) => void"
+            }
+          }
+        },
+        "columns": {
+          "name": "columns",
+          "description": "An array of objects which specifies attributes about each column of your\ndata. Each object has label, name and render attributes.",
+          "type": {
+            "required": true,
+            "raw": "(SortableColumn<BasicDatum & DataType> | NonSortableColumn<BasicDatum & DataType>)[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SortableColumn<BasicDatum & DataType> | NonSortableColumn<BasicDatum & DataType>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(SortableColumn<BasicDatum & DataType> | NonSortableColumn<BasicDatum & DataType>)[]"
+            }
+          }
+        },
+        "fixedLayout": {
+          "name": "fixedLayout",
+          "description": "Table fixed layout",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

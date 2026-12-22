@@ -1,0 +1,29 @@
+{
+  "components": {
+    "data-ellipsis-reveal": {
+      "id": "data-ellipsis-reveal",
+      "name": "EllipsisReveal",
+      "path": "./stories/EllipsisReveal.stories.tsx",
+      "import": "import { EllipsisReveal as EllipsisRevealComponent } from 'franklin-sites';",
+      "stories": {
+        "data-ellipsis-reveal--ellipsis-reveal": {
+          "id": "data-ellipsis-reveal--ellipsis-reveal",
+          "name": "Ellipsis Reveal",
+          "snippet": "const EllipsisReveal = () => (\n  <>\n    Some text{' '}\n    <EllipsisRevealComponent>{getLipsumSentences()}</EllipsisRevealComponent>\n  </>\n);",
+          "template": [
+            "const EllipsisReveal = () => (\n  <>\n    Some text{' '}\n    <EllipsisRevealComponent>{getLipsumSentences()}</EllipsisRevealComponent>\n  </>\n);"
+          ]
+        },
+        "data-ellipsis-reveal--ellipsis-reveal-in-group": {
+          "id": "data-ellipsis-reveal--ellipsis-reveal-in-group",
+          "name": "Ellipsis Reveal In Group",
+          "snippet": "const EllipsisRevealInGroup = () => (\n  <EllipsisRevealComponent.Provider>\n    <p>\n      Some text{' '}\n      <EllipsisRevealComponent contextKey=\"group\">\n        {getLipsumSentences()}\n      </EllipsisRevealComponent>\n    </p>\n    <p>\n      Some other text{' '}\n      <EllipsisRevealComponent contextKey=\"group\">\n        {getLipsumSentences()}\n      </EllipsisRevealComponent>\n    </p>\n    <p>\n      Some other text again{' '}\n      <EllipsisRevealComponent contextKey=\"group\">\n        {getLipsumSentences()}\n      </EllipsisRevealComponent>\n    </p>\n  </EllipsisRevealComponent.Provider>\n);",
+          "template": [
+            "const EllipsisRevealInGroup = () => (\n  <EllipsisRevealComponent.Provider>\n    <p>\n      Some text{' '}\n      <EllipsisRevealComponent contextKey=\"group\">\n        {getLipsumSentences()}\n      </EllipsisRevealComponent>\n    </p>\n    <p>\n      Some other text{' '}\n      <EllipsisRevealComponent contextKey=\"group\">\n        {getLipsumSentences()}\n      </EllipsisRevealComponent>\n    </p>\n    <p>\n      Some other text again{' '}\n      <EllipsisRevealComponent contextKey=\"group\">\n        {getLipsumSentences()}\n      </EllipsisRevealComponent>\n    </p>\n  </EllipsisRevealComponent.Provider>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

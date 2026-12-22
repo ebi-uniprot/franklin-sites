@@ -1,0 +1,90 @@
+{
+  "components": {
+    "biocomponents-evidence-tag": {
+      "id": "biocomponents-evidence-tag",
+      "path": "./stories/EvidenceTag.stories.tsx",
+      "name": "EvidenceTagComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "EvidenceTag",
+        "exportName": "EvidenceTag",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Displayed on the tag",
+            "defaultValue": null,
+            "parent": {
+              "name": "EvidenceTagProps",
+              "fileName": "src/components/evidence-tag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/evidence-tag.tsx"
+              }
+            ]
+          },
+          "iconComponent": {
+            "name": "iconComponent",
+            "required": false,
+            "type": {
+              "name": "ReactElement<unknown, string | JSXElementConstructor<any>>"
+            },
+            "description": "Icon to display",
+            "defaultValue": {
+              "value": "<EvidenceTagIcon width={size} height={size} />"
+            },
+            "parent": {
+              "name": "EvidenceTagProps",
+              "fileName": "src/components/evidence-tag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/evidence-tag.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Displayed on the tag",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "iconComponent": {
+          "name": "iconComponent",
+          "description": "Icon to display",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactElement<unknown, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<unknown, string | JSXElementConstructor<any>>"
+            },
+            "defaultValue": {
+              "summary": "<EvidenceTagIcon />",
+              "detail": "<EvidenceTagIcon width={size} height={size} />"
+            }
+          }
+        }
+      }
+    }
+  }
+}

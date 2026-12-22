@@ -1,0 +1,187 @@
+{
+  "components": {
+    "data-info-list": {
+      "id": "data-info-list",
+      "path": "./stories/InfoList.stories.tsx",
+      "name": "InfoList",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "InfoList",
+        "exportName": "InfoList",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "infoData": {
+            "name": "infoData",
+            "required": false,
+            "type": {
+              "name": "InfoListItem[]",
+              "element": {
+                "name": "InfoListItem"
+              }
+            },
+            "description": "An array of objects each containing 'title' and 'content'",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/info-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/info-list.tsx"
+              }
+            ]
+          },
+          "columns": {
+            "name": "columns",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "A boolean indicating whether the component should span multiple\ncolumns on medium to large screens or not.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/info-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/info-list.tsx"
+              }
+            ]
+          },
+          "isCompact": {
+            "name": "isCompact",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "A boolean indicating whether the component should render\nas a compact list",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/info-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/info-list.tsx"
+              }
+            ]
+          },
+          "highlightFirstItem": {
+            "name": "highlightFirstItem",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Should the first content item in the InfoList be bold",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/info-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/info-list.tsx"
+              }
+            ]
+          },
+          "noTitles": {
+            "name": "noTitles",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Display titles or not",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/info-list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/info-list.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "infoData": {
+          "name": "infoData",
+          "description": "An array of objects each containing 'title' and 'content'",
+          "type": {
+            "required": false,
+            "raw": "InfoListItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "InfoListItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "InfoListItem[]"
+            }
+          }
+        },
+        "columns": {
+          "name": "columns",
+          "description": "A boolean indicating whether the component should span multiple\ncolumns on medium to large screens or not.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "isCompact": {
+          "name": "isCompact",
+          "description": "A boolean indicating whether the component should render\nas a compact list",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "highlightFirstItem": {
+          "name": "highlightFirstItem",
+          "description": "Should the first content item in the InfoList be bold",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "noTitles": {
+          "name": "noTitles",
+          "description": "Display titles or not",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

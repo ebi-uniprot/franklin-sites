@@ -1,0 +1,37 @@
+{
+  "components": {
+    "forms-button": {
+      "id": "forms-button",
+      "name": "ButtonComponent",
+      "path": "./stories/Buttons.stories.tsx",
+      "import": "import { Button as ButtonComponent, DownloadIcon } from 'franklin-sites';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "forms-button--button": {
+          "id": "forms-button--button",
+          "name": "Button",
+          "snippet": "const Button = ({ color, disabled, onClick }) => (\n  <div style={{ '--main-button-color': color } as CSSProperties}>\n    <div>\n      <ButtonComponent disabled={disabled} onClick={onClick}>\n        Primary\n      </ButtonComponent>\n    </div>\n    <div>\n      <ButtonComponent\n        variant=\"secondary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        Secondary\n      </ButtonComponent>\n    </div>\n    <div>\n      <ButtonComponent\n        variant=\"tertiary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        Tertiary\n      </ButtonComponent>\n    </div>\n  </div>\n);",
+          "template": [
+            "const Button = ({ color, disabled, onClick }) => (\n  <div style={{ '--main-button-color': color } as CSSProperties}>\n    <div>\n      <ButtonComponent disabled={disabled} onClick={onClick}>\n        Primary\n      </ButtonComponent>\n    </div>\n    <div>\n      <ButtonComponent\n        variant=\"secondary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        Secondary\n      </ButtonComponent>\n    </div>\n    <div>\n      <ButtonComponent\n        variant=\"tertiary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        Tertiary\n      </ButtonComponent>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "forms-button--button-groups": {
+          "id": "forms-button--button-groups",
+          "name": "Button Groups",
+          "snippet": "const ButtonGroups = ({ color, disabled, onClick }) => (\n  <div style={{ '--main-button-color': color } as CSSProperties}>\n    <div className=\"button-group\">\n      <button className=\"button tertiary\" type=\"button\" onClick={onClick}>\n        One\n      </button>\n      <button className=\"button tertiary\" type=\"button\" onClick={onClick}>\n        Two\n      </button>\n      <button className=\"button tertiary\" type=\"button\" onClick={onClick}>\n        Three\n      </button>\n    </div>\n    <div className=\"button-group\">\n      <ButtonComponent disabled={disabled} onClick={onClick}>\n        One\n      </ButtonComponent>\n      <ButtonComponent disabled={disabled} onClick={onClick}>\n        Two\n      </ButtonComponent>\n      <ButtonComponent disabled={disabled} onClick={onClick}>\n        Three\n      </ButtonComponent>\n    </div>\n    <div className=\"button-group\">\n      <ButtonComponent\n        variant=\"secondary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        One\n      </ButtonComponent>\n      <ButtonComponent\n        variant=\"secondary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        Two\n      </ButtonComponent>\n      <ButtonComponent\n        variant=\"secondary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        Three\n      </ButtonComponent>\n    </div>\n    <div className=\"button-group\">\n      <ButtonComponent\n        variant=\"tertiary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        One\n      </ButtonComponent>\n      <ButtonComponent\n        variant=\"tertiary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        Two\n      </ButtonComponent>\n      <ButtonComponent\n        variant=\"tertiary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        Three\n      </ButtonComponent>\n    </div>\n  </div>\n);",
+          "template": [
+            "const ButtonGroups = ({ color, disabled, onClick }) => (\n  <div style={{ '--main-button-color': color } as CSSProperties}>\n    <div className=\"button-group\">\n      <button className=\"button tertiary\" type=\"button\" onClick={onClick}>\n        One\n      </button>\n      <button className=\"button tertiary\" type=\"button\" onClick={onClick}>\n        Two\n      </button>\n      <button className=\"button tertiary\" type=\"button\" onClick={onClick}>\n        Three\n      </button>\n    </div>\n    <div className=\"button-group\">\n      <ButtonComponent disabled={disabled} onClick={onClick}>\n        One\n      </ButtonComponent>\n      <ButtonComponent disabled={disabled} onClick={onClick}>\n        Two\n      </ButtonComponent>\n      <ButtonComponent disabled={disabled} onClick={onClick}>\n        Three\n      </ButtonComponent>\n    </div>\n    <div className=\"button-group\">\n      <ButtonComponent\n        variant=\"secondary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        One\n      </ButtonComponent>\n      <ButtonComponent\n        variant=\"secondary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        Two\n      </ButtonComponent>\n      <ButtonComponent\n        variant=\"secondary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        Three\n      </ButtonComponent>\n    </div>\n    <div className=\"button-group\">\n      <ButtonComponent\n        variant=\"tertiary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        One\n      </ButtonComponent>\n      <ButtonComponent\n        variant=\"tertiary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        Two\n      </ButtonComponent>\n      <ButtonComponent\n        variant=\"tertiary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        Three\n      </ButtonComponent>\n    </div>\n  </div>\n);"
+          ]
+        },
+        "forms-button--with-icon": {
+          "id": "forms-button--with-icon",
+          "name": "With Icon",
+          "snippet": "const WithIcon = ({ color, disabled, onClick }) => (\n  <div style={{ '--main-button-color': color } as CSSProperties}>\n    <div>\n      <ButtonComponent disabled={disabled} onClick={onClick}>\n        <DownloadIcon />\n        Primary\n      </ButtonComponent>\n    </div>\n    <div>\n      <ButtonComponent\n        variant=\"secondary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        <DownloadIcon />\n        Secondary\n      </ButtonComponent>\n    </div>\n    <div>\n      <ButtonComponent\n        variant=\"tertiary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        <DownloadIcon />\n        Tertiary\n      </ButtonComponent>\n    </div>\n  </div>\n);",
+          "template": [
+            "const WithIcon = ({ color, disabled, onClick }) => (\n  <div style={{ '--main-button-color': color } as CSSProperties}>\n    <div>\n      <ButtonComponent disabled={disabled} onClick={onClick}>\n        <DownloadIcon />\n        Primary\n      </ButtonComponent>\n    </div>\n    <div>\n      <ButtonComponent\n        variant=\"secondary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        <DownloadIcon />\n        Secondary\n      </ButtonComponent>\n    </div>\n    <div>\n      <ButtonComponent\n        variant=\"tertiary\"\n        disabled={disabled}\n        onClick={onClick}\n      >\n        <DownloadIcon />\n        Tertiary\n      </ButtonComponent>\n    </div>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

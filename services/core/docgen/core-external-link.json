@@ -1,0 +1,163 @@
+{
+  "components": {
+    "core-external-link": {
+      "id": "core-external-link",
+      "path": "./stories/ExternalLink.stories.tsx",
+      "name": "EL",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ExternalLink",
+        "exportName": "ExternalLink",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "url": {
+            "name": "url",
+            "required": true,
+            "type": {
+              "name": "string | null"
+            },
+            "description": "The location that is visted when clicked",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/external-link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/external-link.tsx"
+              }
+            ]
+          },
+          "newTab": {
+            "name": "newTab",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Decides if a new browser tab should be opened or not, defaults to true",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/external-link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/external-link.tsx"
+              }
+            ]
+          },
+          "tidyUrl": {
+            "name": "tidyUrl",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/external-link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/external-link.tsx"
+              }
+            ]
+          },
+          "noIcon": {
+            "name": "noIcon",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/external-link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/external-link.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "url": {
+          "name": "url",
+          "description": "The location that is visted when clicked",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | null"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null"
+            }
+          }
+        },
+        "newTab": {
+          "name": "newTab",
+          "description": "Decides if a new browser tab should be opened or not, defaults to true",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "tidyUrl": {
+          "name": "tidyUrl",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "noIcon": {
+          "name": "noIcon",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

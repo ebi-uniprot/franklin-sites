@@ -1,0 +1,129 @@
+{
+  "components": {
+    "layout-card": {
+      "id": "layout-card",
+      "path": "./stories/Card.stories.tsx",
+      "name": "CardComponent",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Card",
+        "exportName": "Card",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "header": {
+            "name": "header",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The card header (should include the wanted heading level)",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/card.tsx"
+              }
+            ]
+          },
+          "headerSeparator": {
+            "name": "headerSeparator",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Does the card header need a separator? Defaults to true",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/card.tsx"
+              }
+            ]
+          },
+          "links": {
+            "name": "links",
+            "required": false,
+            "type": {
+              "name": "ReactNode[]",
+              "element": {
+                "name": "ReactNode"
+              }
+            },
+            "description": "Link components to be displayed at the bottom of the card",
+            "defaultValue": null,
+            "parent": {
+              "name": "Props",
+              "fileName": "src/components/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/card.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "header": {
+          "name": "header",
+          "description": "The card header (should include the wanted heading level)",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "headerSeparator": {
+          "name": "headerSeparator",
+          "description": "Does the card header need a separator? Defaults to true",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "links": {
+          "name": "links",
+          "description": "Link components to be displayed at the bottom of the card",
+          "type": {
+            "required": false,
+            "raw": "ReactNode[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ReactNode"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

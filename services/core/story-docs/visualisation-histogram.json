@@ -1,0 +1,39 @@
+{
+  "components": {
+    "visualisation-histogram": {
+      "id": "visualisation-histogram",
+      "name": "HistogramComponent",
+      "path": "./stories/Histogram.stories.tsx",
+      "import": "import { Histogram as HistogramComponent } from 'franklin-sites';\nimport { getGaussianSample, getUniformSample } from '../src/mock-data/probability-distribution-sample';",
+      "stories": {
+        "visualisation-histogram--gaussian": {
+          "id": "visualisation-histogram--gaussian",
+          "name": "Gaussian",
+          "snippet": "const Gaussian = ({ values, nBins, binSize, xLabel, yLabel, barGap, color }) => (\n  <HistogramComponent\n    values={values}\n    nBins={nBins}\n    binSize={binSize}\n    xLabel={xLabel}\n    yLabel={yLabel}\n    style={\n      {\n        '--main-histogram-color': color,\n        '--histogram-bar-gap': barGap,\n      } as Style\n    }\n  />\n);",
+          "template": [
+            "const Gaussian = ({ values, nBins, binSize, xLabel, yLabel, barGap, color }) => (\n  <HistogramComponent\n    values={values}\n    nBins={nBins}\n    binSize={binSize}\n    xLabel={xLabel}\n    yLabel={yLabel}\n    style={\n      {\n        '--main-histogram-color': color,\n        '--histogram-bar-gap': barGap,\n      } as Style\n    }\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `nValues` could not be resolved statically."
+        },
+        "visualisation-histogram--uniform": {
+          "id": "visualisation-histogram--uniform",
+          "name": "Uniform",
+          "snippet": "const Uniform = ({ values, nBins, binSize, xLabel, yLabel, barGap, color }) => (\n  <HistogramComponent\n    values={values}\n    nBins={nBins}\n    binSize={binSize}\n    xLabel={xLabel}\n    yLabel={yLabel}\n    style={\n      {\n        '--main-histogram-color': color,\n        '--histogram-bar-gap': barGap,\n      } as Style\n    }\n  />\n);",
+          "template": [
+            "const Uniform = ({ values, nBins, binSize, xLabel, yLabel, barGap, color }) => (\n  <HistogramComponent\n    values={values}\n    nBins={nBins}\n    binSize={binSize}\n    xLabel={xLabel}\n    yLabel={yLabel}\n    style={\n      {\n        '--main-histogram-color': color,\n        '--histogram-bar-gap': barGap,\n      } as Style\n    }\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `nValues` could not be resolved statically."
+        },
+        "visualisation-histogram--changing-gaussian": {
+          "id": "visualisation-histogram--changing-gaussian",
+          "name": "Changing Gaussian",
+          "snippet": "const ChangingGaussian = ({\n  nBins,\n  xLabel,\n  yLabel,\n  barGap,\n  color,\n}) => {\n  const intervalRef = useRef<number | undefined>(undefined);\n\n  const [filteredSample, setFilteredSample] = useState(\n    gaussianSample.filter(randomFilter)\n  );\n\n  useEffect(() => {\n    intervalRef.current = window.setInterval(() => {\n      setFilteredSample(gaussianSample.filter(randomFilter));\n    }, 3000);\n    return () => window.clearInterval(intervalRef.current);\n  }, []);\n  return (\n    <HistogramComponent\n      values={filteredSample}\n      unfilteredValues={gaussianSample}\n      nBins={nBins!}\n      xLabel={xLabel}\n      yLabel={yLabel}\n      min={gaussianMin}\n      max={gaussianMax}\n      unfilteredValuesShadow={0.1}\n      style={\n        {\n          '--main-histogram-color': color,\n          '--histogram-bar-gap': barGap,\n        } as Style\n      }\n    />\n  );\n};",
+          "template": [
+            "const ChangingGaussian = ({\n  nBins,\n  xLabel,\n  yLabel,\n  barGap,\n  color,\n}) => {\n  const intervalRef = useRef<number | undefined>(undefined);\n\n  const [filteredSample, setFilteredSample] = useState(\n    gaussianSample.filter(randomFilter)\n  );\n\n  useEffect(() => {\n    intervalRef.current = window.setInterval(() => {\n      setFilteredSample(gaussianSample.filter(randomFilter));\n    }, 3000);\n    return () => window.clearInterval(intervalRef.current);\n  }, []);\n  return (\n    <HistogramComponent\n      values={filteredSample}\n      unfilteredValues={gaussianSample}\n      nBins={nBins!}\n      xLabel={xLabel}\n      yLabel={yLabel}\n      min={gaussianMin}\n      max={gaussianMax}\n      unfilteredValuesShadow={0.1}\n      style={\n        {\n          '--main-histogram-color': color,\n          '--histogram-bar-gap': barGap,\n        } as Style\n      }\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

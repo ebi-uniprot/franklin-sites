@@ -1,0 +1,188 @@
+{
+  "components": {
+    "layout-header": {
+      "id": "layout-header",
+      "path": "./stories/Header.stories.tsx",
+      "name": "Header",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Header",
+        "exportName": "Header",
+        "filePath": "src/components/index.ts",
+        "props": {
+          "homepageLink": {
+            "name": "homepageLink",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Component to display where the link to the home page will be",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/components/header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/header.tsx"
+              }
+            ]
+          },
+          "search": {
+            "name": "search",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Search component",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/components/header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/header.tsx"
+              }
+            ]
+          },
+          "secondaryItems": {
+            "name": "secondaryItems",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Secondary items",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/components/header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/header.tsx"
+              }
+            ]
+          },
+          "subtext": {
+            "name": "subtext",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Subtext",
+            "defaultValue": null,
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/components/header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/header.tsx"
+              }
+            ]
+          },
+          "isNegative": {
+            "name": "isNegative",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Flag representing if the header should be in a \"negative\" style",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "HeaderProps",
+              "fileName": "src/components/header.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/header.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "homepageLink": {
+          "name": "homepageLink",
+          "description": "Component to display where the link to the home page will be",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "search": {
+          "name": "search",
+          "description": "Search component",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "secondaryItems": {
+          "name": "secondaryItems",
+          "description": "Secondary items",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "subtext": {
+          "name": "subtext",
+          "description": "Subtext",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "isNegative": {
+          "name": "isNegative",
+          "description": "Flag representing if the header should be in a \"negative\" style",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}
